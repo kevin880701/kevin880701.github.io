@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "meta": {
+    "lastUpdated": "2026-12-14",
+    "supportedLanguages": [
+      "zh-TW",
+      "en"
+    ],
+    "syncAssistantCompatible": true
+  },
+  "basics": {
+    "id": "kevin-liu",
+    "email": "kn880701@gmail.com",
+    "website": "https://kevin880701.github.io",
+    "avatar": "/avatar.png",
+    "socials": [
+      {
+        "id": "social-github",
+        "name": "GitHub",
+        "url": "https://github.com/kevin880701"
+      },
+      {
+        "id": "social-linkedin",
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/%E6%B5%A9%E7%84%B6-%E5%8A%89-27b50a193/"
+      },
+      {
+        "id": "social-line",
+        "name": "Line",
+        "url": "https://line.me/ti/p/gWsAUy83Kv"
+      },
+      {
+        "id": "social-email",
+        "name": "Email",
+        "url": "mailto:kn880701@gmail.com"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "award-2026-taiwan-talk",
+      "year": "2026",
+      "badge": "TOP PRIZE",
+      "image": "/images/taiwan-talk-reward.jpg",
+      "link": "/project/taiwan-talk",
+      "projectId": "taiwan-talk"
+    },
+    {
+      "id": "award-2022-dental-guard",
+      "year": "2022",
+      "badge": "1ST PRIZE",
+      "image": "/images/dental-guard-reward.jpg",
+      "link": "/project/dental-guard",
+      "projectId": "dental-guard"
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-2021-09",
+      "startDate": "2021-09",
+      "endDate": "2023-07",
+      "logo": "/images/education/nutc-logo.jpg"
+    },
+    {
+      "id": "edu-2017-09",
+      "startDate": "2017-09",
+      "endDate": "2021-06",
+      "logo": "/images/education/nutc-logo.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-2025-10",
+      "startDate": "2025-10",
+      "endDate": null,
+      "logo": "/images/experience/ast-logo.png",
+      "isCurrent": true
+    },
+    {
+      "id": "exp-2025-03",
+      "startDate": "2025-03",
+      "endDate": "2025-09",
+      "logo": "/images/experience/ajie-logo.png",
+      "isCurrent": false
+    },
+    {
+      "id": "exp-2023-11",
+      "startDate": "2023-11",
+      "endDate": "2025-02",
+      "logo": "/images/experience/cwo-logo.jpg",
+      "isCurrent": false
+    },
+    {
+      "id": "exp-2020-09",
+      "startDate": "2020-09",
+      "endDate": "2023-07",
+      "logo": "/images/experience/nutc-logo.jpg",
+      "isCurrent": false
+    }
+  ],
+  "projects": [
+    {
+      "id": "tcm-smart-patrol",
+      "slug": "tcm-smart-patrol",
+      "featured": true,
+      "showResume": false,
+      "logo": "/images/tcm-smart-patrol-logo.png",
+      "link": "",
+      "technologies": [
+        "Go",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "LINE Login",
+        "Docker Compose",
+        "Nginx",
+        "GitHub Actions",
+        "Azure"
+      ],
+      "images": []
+    },
+    {
+      "id": "taiwan-talk",
+      "slug": "taiwan-talk",
+      "showResume": true,
+      "logo": "/images/taiwan-talk-logo.png",
+      "link": "",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "lioneers-ast",
+      "slug": "lioneers-ast",
+      "showResume": true,
+      "logo": "/images/lioneers-logo.png",
+      "link": "",
+      "technologies": [],
+      "images": [],
+      "featured": true
+    },
+    {
+      "id": "dental-guard",
+      "slug": "dental-guard",
+      "showResume": true,
+      "logo": "/images/dental-guard-logo.png",
+      "link": "https://www.notion.so/229df9661292801b843ddcd1c8acb897?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "link-home",
+      "slug": "link-home",
+      "showResume": true,
+      "logo": "/images/link-home-logo.png",
+      "link": "https://www.notion.so/18edf966129280aeb148d25d75ec9857?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": true
+    },
+    {
+      "id": "fda",
+      "slug": "fda",
+      "showResume": false,
+      "logo": "/images/fda-logo.png",
+      "link": "https://www.notion.so/211df966129280b58b4ffbc8f85489d9?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "packet-recorder",
+      "slug": "packet-recorder",
+      "showResume": false,
+      "logo": "/images/packet-recorder-logo.png",
+      "link": "https://www.notion.so/210df9661292807cb615e24e74c2620e?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false,
+      "hidden": true
+    },
+    {
+      "id": "ems",
+      "slug": "ems",
+      "showResume": true,
+      "logo": "/images/ems-logo.png",
+      "link": "https://www.notion.so/18edf966129280918b0dc958cf1fa353?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "smart-security",
+      "slug": "smart-security",
+      "showResume": false,
+      "logo": "/images/smart-security-logo.png",
+      "link": "https://www.notion.so/18edf9661292808eaa8ceb03f0fa10b3?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "shou-go",
+      "slug": "shou-go",
+      "showResume": false,
+      "logo": "/images/shou-go-logo.png",
+      "link": "https://www.notion.so/229df966129280728e66e8663b47078f?pvs=21",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "boutik-app",
+      "slug": "boutik-app",
+      "showResume": false,
+      "logo": "/images/boutik-logo.png",
+      "link": "",
+      "technologies": [],
+      "images": [],
+      "featured": false
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-0",
+      "link": "https://www.sciencedirect.com/science/article/abs/pii/S1568494624007373"
+    },
+    {
+      "id": "pub-1",
+      "link": "https://hdl.handle.net/11296/sc5g86"
+    },
+    {
+      "id": "pub-2",
+      "link": "https://link.springer.com/chapter/10.1007/978-981-99-2287-1_100"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1"
+    },
+    {
+      "id": "cert-2"
+    },
+    {
+      "id": "cert-3"
+    },
+    {
+      "id": "cert-4"
+    }
+  ]
+}

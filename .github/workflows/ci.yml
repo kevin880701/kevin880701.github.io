@@ -1,0 +1,45 @@
+name: CI Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate SSOT data & privacy
+        run: npm run data:validate
+
+      - name: Verify public PDFs & manifest
+        run: npm run pdf:verify
+
+      - name: Run unit tests
+        run: CI=true npm test -- --watchAll=false
+
+      - name: Build production bundle & static SEO routes
+        run: npm run build
+
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium
+
+      - name: Run Playwright E2E against production build
+        run: |
+          npx serve -s build -l 3000 &
+          SERVER_PID=$!
+          sleep 3
+          npm run test:e2e
+          kill $SERVER_PID

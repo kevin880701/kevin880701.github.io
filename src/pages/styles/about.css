@@ -44,7 +44,7 @@
 }
 
 .about-image-container {
-	width: 370px;
+	width: min(370px, 100%);
 }
 
 .about-image-wrapper {

@@ -25,12 +25,8 @@ const en = {
 			name: "Hao-Ran Liu",
 			email: "kn880701@gmail.com",
 			logo: "../logo.png",
-			birthday: "1999-07-01",
 			gender: "Male",
 			status: "Employed",
-			phone: "0908-226-952",
-			address: "5F.-3, No. 177, Chengde Rd., Hsinchu City",
-			military: "2018/07~2019/09",
 			licences: ["Motorcycle License", "Driver's License"],
 		},
 	
@@ -382,6 +378,28 @@ const en = {
 		}
 	],
 	projects: [
+		{
+			slug: "tcm-smart-patrol",
+			title: "Smart TCM & Western Medicine Patrol Platform",
+			description: "Built with Go backend, React / TypeScript admin portal, and PostgreSQL, integrating LINE Login and third-party ride-hailing APIs for visit scheduling, task status sync, and Azure cloud operations.",
+			descriptions: [
+				"[Background & Goal] Built a smart patrol and dispatch management platform to support medical visit scheduling, vehicle dispatch, real-time task status synchronization, and notifications.",
+				"[Role & Responsibilities] Core Full-Stack Engineer responsible for Go backend service architecture, React / TypeScript admin portal development, PostgreSQL data layer, and cloud deployment.",
+				"[Architecture & Tech Stack] Go RESTful API & scheduling workers; React + TypeScript management portal; PostgreSQL database; LINE Login authentication.",
+				"[Technical Challenges & Solutions] Designed task status synchronization and notification mechanisms to handle asynchronous state transitions between visit schedules and third-party dispatch.",
+				"[Integration & DevOps] Integrated third-party ride-hailing APIs; established CI/CD and containerized deployment using Docker Compose, Nginx, and GitHub Actions on Microsoft Azure, including data migration and maintenance.",
+				"[Confirmed Outcomes] Delivered an end-to-end production management platform (detailed quantitative metrics pending confirmation; client portal screenshots omitted for confidentiality).",
+			],
+			media: {
+				videos: [],
+				images: [],
+			},
+			logo: "/icons/code_icon.svg",
+			technologies: ["Go", "React", "TypeScript", "PostgreSQL", "LINE Login", "Docker Compose", "Nginx", "GitHub Actions", "Azure"],
+			linkText: "View Project Details",
+			link: "",
+			showResume: false,
+		},
 	    {
 	        title: "Taiwan Talk",
 	        slug: "taiwan-talk",
@@ -1067,12 +1085,12 @@ const en = {
 	    },
 	    {
 	        category: "Web Development",
-	        icon: "/icons/web_icon.png",
+	        icon: "/icons/code_icon.svg",
 	        showResume: true,
 	        description: "Responsible for Web development across LINE LIFF, official websites, and admin dashboard systems.",
 	        skills: [
-	            { name: "React", icon: "/icons/react_icon.png" },
-	            { name: "LINE LIFF", icon: "/icons/line_icon.png" }
+	            { name: "React", icon: "/icons/code_icon.svg" },
+	            { name: "LINE LIFF", icon: "/icons/line-logo.png" }
 	        ]
 	    },
 	    {

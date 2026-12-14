@@ -1,11 +1,33 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import PDFDocument from 'pdfkit';
 
 // Paths
 const currentDir = process.cwd();
 const translationsDir = path.join(currentDir, 'src/i18n/translations');
 const publicDir = path.join(currentDir, 'public');
+const privateOutDir = path.join(currentDir, 'private-output');
+
+const isPrivateMode = process.argv.includes('--mode=private');
+
+function loadPrivatePhone() {
+	if (process.env.PRIVATE_PHONE) return process.env.PRIVATE_PHONE;
+	const privateConfigPath = path.join(currentDir, '.resume.private.json');
+	if (fs.existsSync(privateConfigPath)) {
+		try {
+			const cfg = JSON.parse(fs.readFileSync(privateConfigPath, 'utf8'));
+			return cfg.phone || '';
+		} catch {
+			return '';
+		}
+	}
+	return '';
+}
+
+function computeFileHash(filePath) {
+	return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+}
 
 // Import ES modules dynamically
 const { default: zhTW } = await import(path.join(translationsDir, 'zh-TW.js'));
@@ -162,10 +184,12 @@ function drawMainHeader() {
 	const eduLine = RESUME?.education?.[0]
 		? `${RESUME.education[0].title}｜${RESUME.education[0].department}`
 		: `${primaryEdu.title}｜${primaryEdu.department.replace(/系$/, '')}${primaryEdu.degree}`;
-	const infoText = `${LABELS.location} | ${INFO.main.phone} | ${INFO.main.email}`;
+	const infoText = INFO.main.phone
+		? `${LABELS.location} | ${INFO.main.phone} | ${INFO.main.email}`
+		: `${LABELS.location} | ${INFO.main.email}`;
 	const langPrefix = currentLanguage === 'en' ? 'en' : 'zh-TW';
 	const websiteUrl = `https://kevin880701.github.io/${langPrefix}`;
-	const portfolioUrl = 'https://kevin880701.github.io/case/';
+	const portfolioUrl = `https://kevin880701.github.io/${langPrefix}/projects`;
 	const githubSocial = INFO.socials?.find(s => s.name === 'GitHub');
 	const githubUrl = githubSocial ? githubSocial.url : 'https://github.com/kevin880701';
 
@@ -906,7 +930,18 @@ async function generateResume(language, data, filename) {
 	RESUME = data.resume;
 	LABELS = getPdfLabels(language, data);
 
-	const outputPath = path.join(publicDir, filename);
+	const targetDir = isPrivateMode ? privateOutDir : publicDir;
+	if (!fs.existsSync(targetDir)) fs.mkdirSync(targetDir, { recursive: true });
+	if (isPrivateMode) {
+		const privatePhone = loadPrivatePhone();
+		if (privatePhone) {
+			INFO = { ...INFO, main: { ...INFO.main, phone: privatePhone } };
+		} else {
+			console.warn('⚠️  未偵測到私人聯絡資料（請設定環境變數 PRIVATE_PHONE 或建立 .resume.private.json），將不顯示手機號碼。');
+		}
+	}
+
+	const outputPath = path.join(targetDir, filename);
 	const writeStream = setupDocument(outputPath);
 
 	// P1: 工作能力 (基本資料 -> 個人簡介 -> 核心技術 -> 工作經歷)
@@ -929,7 +964,27 @@ async function generateResume(language, data, filename) {
 	doc.end();
 
 	await new Promise((resolve) => writeStream.on('finish', resolve));
-	console.log(`PDF Resume successfully generated at public/${filename} (${totalPages} pages)!`);
+	const relDir = isPrivateMode ? 'private-output' : 'public';
+	console.log(`PDF Resume successfully generated at ${relDir}/${filename} (${totalPages} pages)!`);
+
+	if (!isPrivateMode) {
+		const zhPdf = path.join(publicDir, 'resume.zh-TW.pdf');
+		const enPdf = path.join(publicDir, 'resume.en.pdf');
+		const manifest = {
+			generatedAt: new Date().toISOString(),
+			hashes: {
+				ssot: computeFileHash(path.join(currentDir, 'src/data/resume.ssot.json')),
+				adapter: computeFileHash(path.join(currentDir, 'src/data/resumeAdapter.js')),
+				zhTW: computeFileHash(path.join(translationsDir, 'zh-TW.js')),
+				en: computeFileHash(path.join(translationsDir, 'en.js')),
+				generator: computeFileHash(path.join(currentDir, 'scripts/generate-pdf.mjs')),
+				avatar: computeFileHash(path.join(publicDir, 'avatar.png')),
+				...(fs.existsSync(zhPdf) ? { zhPdf: computeFileHash(zhPdf) } : {}),
+				...(fs.existsSync(enPdf) ? { enPdf: computeFileHash(enPdf) } : {}),
+			},
+		};
+		fs.writeFileSync(path.join(currentDir, '.resume-pdf-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+	}
 }
 
 await generateResume('zh-TW', zhTW, 'resume.zh-TW.pdf');

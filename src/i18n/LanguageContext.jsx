@@ -1,14 +1,13 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
-import en from "./translations/en";
-import zhTW from "./translations/zh-TW";
+import { getLocalizedDictionary } from "../data/resumeAdapter";
 
 const LANGUAGE_STORAGE_KEY = "site-language";
 
 const dictionaries = {
-	"zh-TW": zhTW,
-	en,
+	"zh-TW": getLocalizedDictionary("zh-TW"),
+	en: getLocalizedDictionary("en"),
 };
 
 const DEFAULT_LANGUAGE = "zh-TW";
@@ -31,6 +30,7 @@ export const LanguageProvider = ({ children }) => {
 
 		if (dictionaries[languageFromPath]) {
 			localStorage.setItem(LANGUAGE_STORAGE_KEY, languageFromPath);
+			document.documentElement.lang = languageFromPath;
 			setLanguageState(languageFromPath);
 			return;
 		}

@@ -4,7 +4,6 @@ import { Helmet } from "react-helmet";
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
 import Logo from "../components/common/logo";
-import Socials from "../components/about/socials";
 
 import { useI18n } from "../i18n/LanguageContext";
 
@@ -52,26 +51,6 @@ const About = () => {
 									{ABOUT.description}
 								</div>
 							</div>
-
-							<div className="about-left-side">
-								<div className="about-image-container">
-									<div className="about-image-wrapper">
-										<img
-											src={`${process.env.PUBLIC_URL}/about.jpg`}
-											alt="about"
-											className="about-image"
-										/>
-									</div>
-								</div>
-
-
-								<div className="about-socials">
-									<Socials />
-								</div>
-							</div>
-						</div>
-						<div className="about-socials-mobile">
-							<Socials />
 						</div>
 					</div>
 					<Skills />

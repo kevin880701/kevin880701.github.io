@@ -4,8 +4,8 @@
 	align-items: stretch;
 	padding-top: 30px;
 	padding-bottom: 30px;
-	margin-left: -35px;
-	margin-right: -35px;
+	margin-left: 0;
+	margin-right: 0;
 }
 
 .all-projects-project {
@@ -17,6 +17,6 @@
 
 @media (max-width: 600px) {
 	.all-projects-project {
-		width: calc(100% / 2);
+		width: 100%;
 	}
 }

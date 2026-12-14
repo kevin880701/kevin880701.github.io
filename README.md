@@ -1,70 +1,84 @@
-# Getting Started with Create React App
+# 劉浩然 (Hao-Ran Liu) — 個人履歷與作品集網站
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+雙語（繁體中文 / 英文）個人履歷與作品集網站，採用 React 與統一履歷主資料來源（SSOT）架構，並支援公開版 / 私人投遞版雙語 PDF 履歷自動生成與驗證。
 
-## Available Scripts
+## 專案架構與目錄說明
 
-In the project directory, you can run:
+```text
+├── public/                 # 靜態資源、公開版 PDF (resume.zh-TW.pdf / resume.en.pdf)
+├── scripts/
+│   ├── generate-pdf.mjs    # 獨立 PDF 產生器（支援 public / private 模式）
+│   ├── verify-pdf.mjs      # PDF 頁數、超連結、隱私與 SHA-256 雜湊驗證
+│   ├── validate-data.mjs   # SSOT ID 唯一性、雙語一致性與資源路徑驗證
+│   ├── export-resume.mjs   # 標準化 JSON 匯出（預留給 Resume Sync Assistant）
+│   ├── postbuild-seo.mjs   # 建置後預生成各語系與專案靜態 HTML 與 sitemap.xml
+│   └── e2e-verify.mjs      # Playwright 多尺寸（320/390/768/1440px）E2E 驗證
+├── src/
+│   ├── data/
+│   │   ├── resume.ssot.json # 履歷主資料來源（Single Source of Truth）
+│   │   └── resumeAdapter.js # SSOT 與雙語文案轉接層
+│   ├── i18n/
+│   │   ├── LanguageContext.jsx
+│   │   └── translations/   # zh-TW.js / en.js 雙語文案
+│   ├── components/         # UI 元件
+│   └── pages/              # 頁面元件
+└── .github/workflows/ci.yml
+```
 
-### `npm start`
+## 本機環境與安裝
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npx playwright install chromium   # 若需執行 E2E 瀏覽器測試
+npm start                         # 啟動本機開發伺服器 (http://localhost:3000)
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## SSOT 資料維護與專案新增
 
-### `npm test`
+1. **客觀事實**（ID、任職/就學日期 `YYYY-MM` 與 `null`、連結、圖片路徑、技術標籤）統一維護於 `src/data/resume.ssot.json`。
+2. **雙語文案**分別維護於 `src/i18n/translations/zh-TW.js` 與 `src/i18n/translations/en.js`。
+3. **新增專案**：先於 `resume.ssot.json` 的 `projects` 加入穩定 `slug` 與客觀欄位，再於 `zh-TW.js` 與 `en.js` 補齊對應 `slug` 的雙語描述，最後執行 `npm run data:validate`。
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## PDF 產生與驗證（Public / Private）
 
-### `npm run build`
+- **產生公開版 PDF**（輸出至 `public/`，不含手機號碼等私人資訊）：
+  ```bash
+  npm run pdf:generate
+  ```
+- **產生私人投遞版 PDF**（輸出至已被 `.gitignore` 忽略的 `private-output/`）：
+  ```bash
+  PRIVATE_PHONE="0912-345-678" npm run pdf:generate:private
+  ```
+  或於專案根目錄建立 `.resume.private.json`（已被 `.gitignore` 忽略）：
+  ```json
+  {
+    "phone": "0912-345-678"
+  }
+  ```
+- **驗證 PDF 與資料雜湊一致性**：
+  ```bash
+  npm run pdf:verify
+  ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## JSON Export（Resume Sync Assistant）
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+node scripts/export-resume.mjs --lang=zh-TW
+node scripts/export-resume.mjs --lang=en
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 測試與 CodeGraph 維護
 
-### `npm run eject`
+- **資料驗證**：`npm run data:validate`
+- **單元測試**：`CI=true npm test -- --watchAll=false`
+- **Playwright E2E 測試**（需先啟動本機伺服器）：`npm run test:e2e`
+- **CodeGraph 索引同步**：修改程式碼後執行 `codegraph sync`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 正式發布前檢查清單
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. `npm run data:validate`
+2. `npm run pdf:generate`（若履歷資料有變更）與 `npm run pdf:verify`
+3. `CI=true npm test -- --watchAll=false`
+4. `npm run build`（自動執行 `postbuild-seo.mjs` 產生靜態路由與 `sitemap.xml`）
+5. `npm run test:e2e`
+6. 確認無私人資料進入 `public/`、`build/` 或 Git tracked files 後再行部署。

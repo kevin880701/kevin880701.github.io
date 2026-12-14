@@ -18,17 +18,22 @@
     "react-ga4": "^2.1.0",
     "react-helmet": "^6.1.0",
     "react-router-dom": "^7.9.1",
-    "react-scripts": "^5.0.1",
     "styled-components": "^6.1.19",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "predeploy": "npm run build",
+    "predeploy": "npm run data:validate && npm run pdf:verify && npm test && npm run build",
     "deploy": "gh-pages -d build -t",
-    "start": "node scripts/generate-pdf.mjs && react-scripts start",
-    "build": "node scripts/generate-pdf.mjs && react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "start": "vite",
+    "build": "vite build",
+    "postbuild": "node scripts/postbuild-seo.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "pdf:generate": "node scripts/generate-pdf.mjs",
+    "pdf:generate:private": "node scripts/generate-pdf.mjs --mode=private",
+    "pdf:verify": "node scripts/verify-pdf.mjs",
+    "resume:export": "node scripts/export-resume.mjs",
+    "test:e2e": "node scripts/e2e-verify.mjs",
+    "test": "vitest run"
   },
   "eslintConfig": {
     "extends": [
@@ -49,7 +54,12 @@
     ]
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
     "gh-pages": "^6.3.0",
-    "pdfkit": "^0.19.1"
+    "jsdom": "^29.1.1",
+    "pdfkit": "^0.19.1",
+    "playwright": "^1.66.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
   }
 }

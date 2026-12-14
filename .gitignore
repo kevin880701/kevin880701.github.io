@@ -23,3 +23,12 @@ yarn-debug.log*
 yarn-error.log*
 
 .idea
+
+# Private resume config and output (never commit)
+.resume.private.json
+private-output/
+
+# Playwright E2E test outputs
+e2e-output/
+playwright-report/
+test-results/

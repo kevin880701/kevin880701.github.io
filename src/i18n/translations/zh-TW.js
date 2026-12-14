@@ -25,12 +25,8 @@ const zhTW = {
 			name: "劉浩然",
 			email: "kn880701@gmail.com",
 			logo: "../logo.png",
-			birthday: "1999-07-01",
 			gender: "男",
 			status: "在職中",
-			phone: "0908-226-952",
-			address: "新竹市成德路177號五樓之3",
-			military: "2018/07~2019/09",
 			licences: ["機車駕照", "汽車駕照"],
 		},
 
@@ -383,6 +379,28 @@ const zhTW = {
 		}
 	],
 	projects: [
+		{
+			slug: "tcm-smart-patrol",
+			title: "中西醫智慧巡診平台",
+			description: "整合 Go 後端服務、React / TypeScript 管理平台與 PostgreSQL，串接 LINE 登入與第三方叫車 API，實現診單排程、任務狀態同步與 Azure 雲端自動化部署維運。",
+			descriptions: [
+				"【專案背景與目標】為支援中西醫巡診與外勤調度作業，建置一套涵蓋診單排程、派車調度、任務狀態即時同步與通知機制的智慧巡診管理平台。",
+				"【個人角色與負責範圍】擔任核心全端開發工程師，負責 Go 後端 API 服務設計與實作、React / TypeScript 管理後台開發、PostgreSQL 資料存取，以及雲端部署與維運流程。",
+				"【系統架構與技術堆疊】後端採用 Go 建置 RESTful API 與排程任務；前端採用 React 與 TypeScript 建置管理平台；資料庫使用 PostgreSQL；身分驗證整合 LINE 登入。",
+				"【技術挑戰與解決方式】針對診單排程與第三方叫車狀態的非同步變化，設計任務狀態同步與通知機制，確保管理端與外勤端狀態一致。",
+				"【系統整合與部署維運】完成第三方叫車 API 整合，並使用 Docker Compose、Nginx 與 GitHub Actions 建立 CI/CD 流程，部署至 Azure 雲端環境，執行資料遷移與日常維運。",
+				"【已確認的專案成果】成功交付具備診單排程、派車整合與狀態通知的完整管理平台（詳細量化營運數據待確認，暫不公開客戶後台截圖）。",
+			],
+			media: {
+				videos: [],
+				images: [],
+			},
+			logo: "/icons/code_icon.svg",
+			technologies: ["Go", "React", "TypeScript", "PostgreSQL", "LINE Login", "Docker Compose", "Nginx", "GitHub Actions", "Azure"],
+			linkText: "查看專案詳情",
+			link: "",
+			showResume: false,
+		},
 		{
 			title: "母語也會通",
 			slug: "taiwan-talk",
@@ -1261,12 +1279,12 @@ const zhTW = {
 		},
 		{
 			category: "Web程式開發",
-			icon: "/icons/web_icon.png",
+			icon: "/icons/code_icon.svg",
 			showResume: true,
 			description: "負責 Web 開發，能用於 LINE LIFF、官網與管理後台系統。",
 			skills: [
-				{ name: "React", icon: "/icons/react_icon.png" },
-				{ name: "Line LIFF", icon: "/icons/line_icon.png" }
+				{ name: "React", icon: "/icons/code_icon.svg" },
+				{ name: "Line LIFF", icon: "/icons/line-logo.png" }
 			]
 		},
 		{

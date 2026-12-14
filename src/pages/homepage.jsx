@@ -99,7 +99,7 @@ const Homepage = () => {
 								<div className="homepage-image-container">
 									<div className="homepage-image-wrapper">
 										<img
-											src={`${process.env.PUBLIC_URL}/homepage.jpg`}
+											src="/homepage.jpg"
 											alt="homepage"
 											className="homepage-image"
 										/>
@@ -140,6 +140,18 @@ const Homepage = () => {
 								/>
 								<span className="homepage-resume-text">{labels.home.downloadResume}</span>
 							</a>
+
+							<Link
+								to={localizedPath("/projects")}
+								className="homepage-resume-button"
+								title={labels.nav?.projects || "作品集"}
+							>
+								<span className="homepage-resume-text">{labels.nav?.projects || "作品集"}</span>
+								<FontAwesomeIcon
+									icon={faArrowRight}
+									className="homepage-resume-icon"
+								/>
+							</Link>
 						</div>
 
 						{INFO.awards && INFO.awards.length > 0 && (
@@ -185,7 +197,7 @@ const Homepage = () => {
 						)}
 
 						<div className="homepage-projects">
-							<AllProjects />
+							<AllProjects featuredOnly />
 						</div>
 
 						<div className="homepage-after-title">
