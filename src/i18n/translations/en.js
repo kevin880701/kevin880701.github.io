@@ -72,12 +72,10 @@ const en = {
 		},
 	},
 	about: {
-	    title: "I am Hao-Ran Liu, a full-stack engineer who loves technology and enjoys challenges.",
+	    title: "From System Design to Product Delivery",
 	    description:
-	        "I am Hao-Ran Liu, a full-stack engineer familiar with iOS / Android App development, Web frontend, backend services, and automated deployment process construction.\n\n" +
-	        "In projects, I am not only responsible for feature development but also frequently participate in architecture planning, cross-platform integration, and post-launch maintenance. With experience in App, frontend, backend, and deployment, I can understand requirements from a complete system perspective, plan data flows, and implement stable and scalable product features.\n\n" +
-	        "In practical development, I utilize AI Agents to assist and improve efficiency; meanwhile, I continue to refine my system design, code architecture, and problem analysis skills to ensure I can assess the feasibility and security risks of AI-generated code, correcting direction promptly when it deviates from requirements or introduces potential vulnerabilities.\n\n" +
-	        "I believe my advantage lies in quickly understanding product requirements and planning stable, maintainable, and scalable technical solutions from a full-stack perspective. I expect to continue accumulating technical depth and creating practical value in challenging product and system development."
+	        "Full-Stack Engineer with expertise in cross-platform iOS / Android app development, Web frontend and backend development, system architecture design, and cloud infrastructure, capable of delivering complete products from requirements analysis, technical evaluation, and system development to cross-system integration, production launch, and operations.\n\n" +
+	        "Holds a Master's degree in Computer Science with research experience in AI image recognition and deep learning, having published multiple academic papers including an SCI international journal article, and twice won awards in MediaTek's \"Genius for Home\" digital innovation competition."
 	},
 	contact: {
 		title: "Contact me, looking forward to any cooperation and communication opportunities",
@@ -93,11 +91,6 @@ const en = {
 	        degree: "Master",
 	        logo: "/images/education/nutc-logo.jpg",
 	        description: [
-	            {
-	                parts: [
-	                    { type: "text", content: "Completed Bachelor's and Master's degrees in Computer Science, focusing on AI image recognition and smart application development." }
-	                ]
-	            },
 	            {
 	                parts: [
 	                    { type: "text", content: "Published Master's thesis " },
@@ -776,9 +769,6 @@ const en = {
 	    }
 	],
 	resume: {
-		biography:
-			"Full-Stack Engineer specializing in Flutter, native Android, React, Go, and cloud infrastructure, with end-to-end product delivery experience from requirements analysis and system architecture design to cross-system integration and production operations.\n" +
-			"Holds a Master's degree in Computer Science with research experience in AI computer vision and deep learning, an SCI journal publication, and two MediaTek \"Genius for Home\" awards.",
 		technicalSkills: [
 			{ category: "Mobile", items: [{ name: "Flutter", bold: true }, { name: "Kotlin", bold: true }, { name: "Java", bold: true }, { name: "Jetpack Compose", bold: false }] },
 			{ category: "Backend", items: [{ name: "Go", bold: true }, { name: "Gin", bold: true }, { name: "GORM", bold: true }, { name: "Flask", bold: false }, { name: "RESTful API", bold: false }, { name: "JWT", bold: false }] },

@@ -73,12 +73,10 @@ const zhTW = {
 		},
 	},
 	about: {
-		title: "我叫劉浩然，一位熱愛技術、享受挑戰的全端工程師。",
+		title: "從系統設計到產品落地",
 		description:
-			"我叫劉浩然，是一位全端工程師，熟悉 iOS / Android App 開發、Web 前端、後端服務，以及自動化部署流程建置。\n\n" +
-			"在專案中，我不只負責功能開發，也經常參與架構規劃、跨端整合與上線後維護。由於同時具備 App、前端、後端與部署經驗，我能從完整系統角度理解需求、規劃資料流程，並將需求落實成穩定、可擴充的產品功能。\n\n" +
-			"實務開發上，我會善用 AI Agent 輔助開發來提升效率；同時也持續精進系統設計、程式架構與問題分析能力，確保自己能判斷 AI 產出的可行性與資安風險，在偏離需求或出現潛在漏洞時及時修正方向。\n\n" +
-			"我認為自己的優勢在於能快速理解產品需求，並以全端角度規劃穩定、可維護且具擴充性的技術方案。未來期望能在具挑戰性的產品與系統開發中，持續累積技術深度並創造實際價值。"
+			"全端工程師，具備 iOS／Android 雙平台應用開發、Web 前後端開發、系統架構設計及雲端基礎架構建置能力，能完成從需求分析、技術評估、系統開發、跨系統整合至正式上線與維運的完整產品交付流程。\n\n" +
+			"擁有資訊工程碩士學位，具 AI 影像辨識與深度學習研究經驗，曾發表多篇學術論文，包含 SCI 國際期刊論文，並兩度獲得聯發科技「智在家鄉」數位創新競賽獎項。"
 	},
 	contact: {
 		title: "與我聯繫，期待任何合作與交流的機會",
@@ -94,11 +92,6 @@ const zhTW = {
 			degree: "碩士",
 			logo: "/images/education/nutc-logo.jpg",
 			description: [
-				{
-					parts: [
-						{ type: "text", content: "完成資訊工程學士與碩士學位，研究領域聚焦於 AI 影像辨識與智慧應用開發。" }
-					]
-				},
 				{
 					parts: [
 						{ type: "text", content: "發表碩士論文 " },
@@ -966,9 +959,6 @@ const zhTW = {
 		}
 	],
 	resume: {
-		biography:
-			"全端工程師，專長涵蓋 Flutter、Android 原生開發、React、Go 與雲端基礎架構，具備從需求分析、系統架構規劃、跨系統整合至正式上線與維運的完整產品交付經驗。\n" +
-			"擁有資訊工程碩士學位，具 AI 影像辨識與深度學習研究經驗，曾發表 SCI 國際期刊論文，並兩度獲得聯發科技「智在家鄉」數位創新競賽獎項。",
 		technicalSkills: [
 			{ category: "Mobile", items: [{ name: "Flutter", bold: true }, { name: "Kotlin", bold: true }, { name: "Java", bold: true }, { name: "Jetpack Compose", bold: false }] },
 			{ category: "Backend", items: [{ name: "Go", bold: true }, { name: "Gin", bold: true }, { name: "GORM", bold: true }, { name: "Flask", bold: false }, { name: "RESTful API", bold: false }, { name: "JWT", bold: false }] },
