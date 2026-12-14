@@ -177,47 +177,23 @@ const zhTW = {
 			logo: "/images/experience/ast-logo.png",
 			description: [
 				{
-					text: "擔任全端工程師，負責維護和開發雙平台行動端、Web與後端系統。"
-				},
-				{
-					text: "主導「中西醫智慧巡診平台」全端系統架構設計與開發，整合前後端資料流、RESTful API 與資料庫規劃。"
-				},
-				{
-					text: "開發 LINE LIFF 課程報名系統，取代人工詢問與登記流程。"
-				},
-				{
-					parts: [
-						{ type: "text", content: "開發 " },
-						{ type: "link", content: "新竹攻城獅", url: "/project/lioneers-ast" },
-						{ type: "text", content: "官方 App，成功服務上千名活躍用戶，並確保雙平台流暢的使用體驗。" }
-					]
-				},
-				{
-					text: "負責服務容器化與雲端環境部署，建置自動化更新流程，確保系統維護的便利性。"
-				}
-			],
-			resumeDescription: [
-				{
-					text: "擔任全端工程師，負責雙平台行動端（Flutter）、Web（React / TypeScript）與後端服務（Go / PostgreSQL）開發與維運。"
-				},
-				{
 					text: "主導中西醫智慧巡診平台從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。"
 				},
 				{
 					text: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立跨系統自動化服務流程。"
 				},
 				{
+					text: "建置 Docker Compose、Nginx 與 GitHub Actions CI/CD 自動化部署流程，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。"
+				},
+				{
 					parts: [
-						{ type: "text", content: "開發「" },
+						{ type: "text", content: "開發" },
 						{ type: "link", content: "新竹攻城獅", url: "/project/lioneers-ast" },
-						{ type: "text", content: "」官方 App，整合會員、活動與門票服務，成功服務上千名活躍用戶並確保雙平台流暢體驗。" }
+						{ type: "text", content: "官方 App，整合會員、活動與門票服務，服務上千名活躍用戶。" }
 					]
 				},
 				{
-					text: "開發 LINE LIFF 課程報名系統，將傳統人工詢問與登記流程全面數位化與自動化。"
-				},
-				{
-					text: "建置 Docker Compose、Nginx 與 GitHub Actions CI/CD 自動化部署流程，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。"
+					text: "開發 LINE LIFF 課程報名系統，將傳統人工詢問與登記流程數位化與自動化。"
 				}
 			]
 		},
@@ -228,18 +204,10 @@ const zhTW = {
 			logo: "/images/experience/ajie-logo.png",
 			description: [
 				{
-					text: "基於開源專案 Chromium 原始碼進行客製化 Android 瀏覽器開發。"
-				},
-				{
-					text: "使用 Java 撰寫 Android Unit Test，實現 50% 以上的測試覆蓋率，確保程式碼品質與穩定性。"
-				}
-			],
-			resumeDescription: [
-				{
 					text: "基於開源專案 Chromium 原始碼進行客製化 Android 瀏覽器開發與功能調校。"
 				},
 				{
-					text: "使用 Java 撰寫 Android Unit Test，實現 50% 以上的測試覆蓋率，確保程式碼品質與系統穩定性。"
+					text: "使用 Java 撰寫 Android 單元測試，達成 50% 以上的測試覆蓋率，提升程式碼品質與系統穩定性。"
 				}
 			]
 		},
@@ -250,32 +218,21 @@ const zhTW = {
 			logo: "/images/experience/cwo-logo.jpg",
 			description: [
 				{
-					text: "擔任 APP 團隊主要開發者，交付超過 5 款 雙平台應用程式，設備包含手機、TV以及車用載具。"
-				},
-				{
-					text: "主導 IoT 智慧裝置 App 開發，處理複雜的 BLE / BluFi 藍牙通訊協定，優化斷線重連機制，使硬體串接成功率提升至 90% 以上。"
-				},
-				{
-					text: "在確保系統流暢度的前提下進行技術選型與重構，完成跨平台的程式開發，為團隊縮減後續 50% 以上 of 開發與維護成本。"
-				}
-			],
-			resumeDescription: [
-				{
 					parts: [
-						{ type: "text", content: "擔任 APP 團隊主要開發者，交付超過 5 款跨手機、TV 與車用載具之雙平台應用，並參與「" },
+						{ type: "text", content: "擔任 App 團隊主要開發者，交付超過 5 款應用，涵蓋手機、TV 與車用載具，並參與 " },
 						{ type: "link", content: "EMS 能源管理系統", url: "/project/ems" },
-						{ type: "text", content: "」架構與硬體整合開發。" }
+						{ type: "text", content: "架構設計與硬體整合。" }
 					]
 				},
 				{
 					parts: [
-						{ type: "text", content: "主導「" },
+						{ type: "text", content: "主導" },
 						{ type: "link", content: "廚事寶智慧廚電", url: "/project/link-home" },
-						{ type: "text", content: "」等 IoT 裝置 App 開發，處理 BLE / BluFi 藍牙通訊協定並優化斷線重連機制，使硬體串接成功率提升至 90% 以上。" }
+						{ type: "text", content: "等 IoT 裝置 App 開發，整合 BLE / BluFi 通訊協定並優化斷線重連機制，使硬體串接成功率提升至 90% 以上。" }
 					]
 				},
 				{
-					text: "在確保系統流暢度的前提下進行跨平台技術選型與重構，為團隊縮減後續 50% 以上之開發與維護成本。"
+					text: "進行跨平台技術選型與系統重構，在維持系統流暢度的前提下，降低團隊後續 50% 以上的開發與維護成本。"
 				}
 			]
 		},
@@ -286,35 +243,14 @@ const zhTW = {
 			logo: "/images/experience/nutc-logo.jpg",
 			description: [
 				{
-					text: "參與產學合作擔任實習工程師，使用 Java 與 Kotlin 開發與維護校內系統及 Android App，應用領域涵蓋 IoT 資料串流、藍牙連線、健康照護與機器人控制。"
-				},
-				{
 					parts: [
-						{ type: "text", content: "參與食藥署合作專案 " },
-						{ type: "link", content: "移動FDA", url: "/project/fda" },
-						{ type: "text", content: "：利用 Flutter 協助將傳統紙本稽查流程數位化，導入離線資料儲存與廠商電子簽名功能，大幅提升政府稽查之行政效率。" }
+						{ type: "text", content: "參與產學合作，使用 Java、Kotlin 與 Flutter 開發食藥署\"" },
+						{ type: "link", content: "移動 FDA", url: "/project/fda" },
+						{ type: "text", content: "\"(離線稽查與電子簽名)及\"台達機械助手\"等智慧應用。" }
 					]
 				},
 				{
-					text: "參與「台達機械助手」等校內合作專案，支援系統設計與功能開發。"
-				},
-				{
-					text: "參與「Dr.Voice 嗓音衛教」與「口腔衛教系統」等專案，負責行動應用程式開發與裝置整合。"
-				},
-				{
-					text: "與警政署合作專案，使用 Kotlin 開發 App，實現網路封包與 UI 行為側錄與分析。"
-				}
-			],
-			resumeDescription: [
-				{
-					parts: [
-						{ type: "text", content: "參與產學合作擔任實習工程師，使用 Java、Kotlin 與 Flutter 開發食藥署「" },
-						{ type: "link", content: "移動FDA", url: "/project/fda" },
-						{ type: "text", content: "」（離線稽查與電子簽名）及「台達機械助手」等智慧應用。" }
-					]
-				},
-				{
-					text: "參與「Dr.Voice 嗓音衛教」、「口腔衛教系統」及警政署合作專案，負責行動端開發、藍牙/IoT 裝置整合與網路封包/UI 行為側錄分析。"
+					text: "參與 Dr. Voice 嗓音衛教、口腔衛教系統及警政署合作專案，負責行動端開發、藍牙與 IoT 裝置整合，以及網路封包與 UI 行為側錄分析。"
 				}
 			]
 		}

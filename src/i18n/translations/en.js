@@ -176,47 +176,23 @@ const en = {
 	        logo: "/images/experience/ast-logo.png",
 	        description: [
 	            {
-	                text: "Served as a full-stack engineer, responsible for maintaining and developing cross-platform mobile, Web, and backend systems."
-	            },
-	            {
-	                text: "Led full-stack architecture and development of the \"Smart TCM-Western Medicine Ward Round Platform\", integrating frontend-backend data flows, RESTful APIs, and database design."
-	            },
-	            {
-	                text: "Developed the LINE LIFF course registration system, replacing manual inquiry and registration processes."
-	            },
-	            {
-	                parts: [
-	                    { type: "text", content: "Developed the official App for " },
-	                    { type: "link", content: "Hsinchu Lioneers", url: "/project/lioneers-ast" },
-	                    { type: "text", content: ", successfully serving thousands of active users and ensuring a smooth cross-platform experience." }
-	                ]
-	            },
-	            {
-	                text: "Responsible for service containerization and cloud environment deployment, building automated update processes to ensure the convenience of system maintenance."
-	            }
-	        ],
-	        resumeDescription: [
-	            {
-	                text: "Full-Stack Engineer responsible for developing and maintaining cross-platform mobile Apps (Flutter), Web frontends (React / TypeScript), and backend services (Go / PostgreSQL)."
-	            },
-	            {
 	                text: "Led the Smart TCM-Western Medicine Ward Round Platform from requirements analysis and system architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database."
 	            },
 	            {
 	                text: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish automated cross-system workflows."
 	            },
 	            {
+	                text: "Built Docker Compose, Nginx, and GitHub Actions CI/CD pipelines, and managed Azure / GCP cloud infrastructure, database migrations, and production operations."
+	            },
+	            {
 	                parts: [
 	                    { type: "text", content: "Developed the official App for " },
 	                    { type: "link", content: "Hsinchu Lioneers", url: "/project/lioneers-ast" },
-	                    { type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users smoothly across iOS and Android." }
+	                    { type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users." }
 	                ]
 	            },
 	            {
-	                text: "Built a LINE LIFF course registration system, digitizing and automating manual inquiry and enrollment workflows."
-	            },
-	            {
-	                text: "Built Docker Compose, Nginx, and GitHub Actions CI/CD pipelines, and managed Azure / GCP cloud infrastructure, database migrations, and production operations."
+	                text: "Developed a LINE LIFF course registration system, digitizing and automating manual inquiry and enrollment workflows."
 	            }
 	        ]
 	    },
@@ -227,18 +203,10 @@ const en = {
 	        logo: "/images/experience/ajie-logo.png",
 	        description: [
 	            {
-	                text: "Developed a customized Android browser based on the Chromium open-source project."
-	            },
-	            {
-	                text: "Wrote Android Unit Tests using Java, achieving over 50% test coverage to ensure code quality and stability."
-	            }
-	        ],
-	        resumeDescription: [
-	            {
 	                text: "Customized and maintained an Android browser based on the open-source Chromium codebase."
 	            },
 	            {
-	                text: "Implemented Android Unit Tests in Java, achieving over 50% test coverage to ensure code quality and stability."
+	                text: "Wrote Android Unit Tests in Java, achieving over 50% test coverage to improve code quality and system stability."
 	            }
 	        ]
 	    },
@@ -249,28 +217,17 @@ const en = {
 	        logo: "/images/experience/cwo-logo.jpg",
 	        description: [
 	            {
-	                text: "Served as the primary developer of the APP team, delivering over 5 cross-platform applications across mobile phones, TVs, and in-vehicle systems."
-	            },
-	            {
-	                text: "Led the development of IoT smart device Apps, handling complex BLE / BluFi Bluetooth communication protocols, optimizing the disconnection reconnection mechanism, and increasing the hardware connection success rate to over 90%."
-	            },
-	            {
-	                text: "Conducted technology selection and refactoring while ensuring system fluency, completing cross-platform programming, reducing development and maintenance costs for the team by over 50%."
-	            }
-	        ],
-	        resumeDescription: [
-	            {
 	                parts: [
-	                    { type: "text", content: "Lead App developer delivering 5+ cross-platform apps across mobile, TV, and in-vehicle devices, and contributed to " },
+	                    { type: "text", content: "Lead App developer delivering 5+ apps across mobile, TV, and in-vehicle devices, and contributed to " },
 	                    { type: "link", content: "EMS Energy Management System", url: "/project/ems" },
-	                    { type: "text", content: " architecture and hardware integration." }
+	                    { type: "text", content: " architecture design and hardware integration." }
 	                ]
 	            },
 	            {
 	                parts: [
 	                    { type: "text", content: "Led IoT smart appliance App development (" },
 	                    { type: "link", content: "LinkHome Smart Kitchen", url: "/project/link-home" },
-	                    { type: "text", content: "), handling BLE / BluFi protocols and reconnection logic to boost hardware pairing success rate above 90%." }
+	                    { type: "text", content: "), integrating BLE / BluFi protocols and optimizing reconnection logic to boost hardware pairing success rate above 90%." }
 	                ]
 	            },
 	            {
@@ -285,35 +242,14 @@ const en = {
 	        logo: "/images/experience/nutc-logo.jpg",
 	        description: [
 	            {
-	                text: "Participated in industry-academia cooperation as an intern engineer, developed and maintained campus systems and Android Apps using Java and Kotlin, covering areas such as IoT data streaming, Bluetooth connectivity, healthcare, and robot control."
-	            },
-	            {
 	                parts: [
-	                    { type: "text", content: "Participated in the FDA collaboration project " },
+	                    { type: "text", content: "Participated in industry-academia cooperation using Java, Kotlin, and Flutter to build FDA's \"" },
 	                    { type: "link", content: "Mobile FDA", url: "/project/fda" },
-	                    { type: "text", content: ": Used Flutter to assist in digitizing the traditional paper inspection process, introduced offline data storage and electronic signature functions for vendors, significantly improving the government's inspection administrative efficiency." }
+	                    { type: "text", content: "\" (offline inspection & e-signature) and \"Delta Robot Assistant\"." }
 	                ]
 	            },
 	            {
-	                text: "Participated in campus collaboration projects such as the \"Delta Robot Assistant\", supporting system design and feature development."
-	            },
-	            {
-	                text: "Participated in projects like \"Dr. Voice Education\" and \"Dental Guard\", responsible for mobile application development and device integration."
-	            },
-	            {
-	                text: "Collaborated with the National Police Agency on a project, using Kotlin to develop an App to intercept and analyze network packets and UI behavior."
-	            }
-	        ],
-	        resumeDescription: [
-	            {
-	                parts: [
-	                    { type: "text", content: "Industry-academia intern engineer using Java, Kotlin, and Flutter to build FDA's " },
-	                    { type: "link", content: "Mobile FDA", url: "/project/fda" },
-	                    { type: "text", content: " (offline inspection & e-signature) and the \"Delta Robot Assistant\"." }
-	                ]
-	            },
-	            {
-	                text: "Contributed to \"Dr. Voice\", \"Dental Guard\", and a National Police Agency project, handling mobile development, BLE/IoT integration, and packet/UI behavior analysis."
+	                text: "Contributed to \"Dr. Voice\", \"Dental Guard\", and a National Police Agency project, handling mobile development, Bluetooth / IoT integration, and network packet & UI behavior analysis."
 	            }
 	        ]
 	    }
