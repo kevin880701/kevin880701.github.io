@@ -39,7 +39,7 @@ const zhTW = {
 			{ name: "電腦軟體應用乙級", issuer: "勞動部勞動力發展署技能檢定中心" },
 			{ name: "晶心開發系統技術能力檢定(ANDES)", issuer: "晶心科技" },
 			{ name: "專業英文詞彙能力國際認證(PVQC)", issuer: "GLAD" },
-			{ name: "IPAS 經濟部物聯網應用工程師-初級", issuer: "經濟部" },
+			{ name: "iPAS 經濟部物聯網應用工程師-初級", issuer: "經濟部" },
 		],
 
 		socials: [
@@ -184,6 +184,9 @@ const zhTW = {
 					text: "擔任全端工程師，負責維護和開發雙平台行動端、Web與後端系統。"
 				},
 				{
+					text: "主導「中西醫智慧巡診平台」全端系統架構設計與開發，整合前後端資料流、RESTful API 與資料庫規劃。"
+				},
+				{
 					text: "開發 LINE LIFF 課程報名系統，取代人工詢問與登記流程。"
 				},
 				{
@@ -195,6 +198,30 @@ const zhTW = {
 				},
 				{
 					text: "負責服務容器化與雲端環境部署，建置自動化更新流程，確保系統維護的便利性。"
+				}
+			],
+			resumeDescription: [
+				{
+					text: "擔任全端工程師，負責雙平台行動端（Flutter）、Web（React / TypeScript）與後端服務（Go / PostgreSQL）開發與維運。"
+				},
+				{
+					text: "主導中西醫智慧巡診平台從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。"
+				},
+				{
+					text: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立跨系統自動化服務流程。"
+				},
+				{
+					parts: [
+						{ type: "text", content: "開發「" },
+						{ type: "link", content: "新竹攻城獅", url: "/project/lioneers-ast" },
+						{ type: "text", content: "」官方 App，整合會員、活動與門票服務，成功服務上千名活躍用戶並確保雙平台流暢體驗。" }
+					]
+				},
+				{
+					text: "開發 LINE LIFF 課程報名系統，將傳統人工詢問與登記流程全面數位化與自動化。"
+				},
+				{
+					text: "建置 Docker Compose、Nginx 與 GitHub Actions CI/CD 自動化部署流程，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。"
 				}
 			]
 		},
@@ -209,6 +236,14 @@ const zhTW = {
 				},
 				{
 					text: "使用 Java 撰寫 Android Unit Test，實現 50% 以上的測試覆蓋率，確保程式碼品質與穩定性。"
+				}
+			],
+			resumeDescription: [
+				{
+					text: "基於開源專案 Chromium 原始碼進行客製化 Android 瀏覽器開發與功能調校。"
+				},
+				{
+					text: "使用 Java 撰寫 Android Unit Test，實現 50% 以上的測試覆蓋率，確保程式碼品質與系統穩定性。"
 				}
 			]
 		},
@@ -226,6 +261,25 @@ const zhTW = {
 				},
 				{
 					text: "在確保系統流暢度的前提下進行技術選型與重構，完成跨平台的程式開發，為團隊縮減後續 50% 以上 of 開發與維護成本。"
+				}
+			],
+			resumeDescription: [
+				{
+					parts: [
+						{ type: "text", content: "擔任 APP 團隊主要開發者，交付超過 5 款跨手機、TV 與車用載具之雙平台應用，並參與「" },
+						{ type: "link", content: "EMS 能源管理系統", url: "/project/ems" },
+						{ type: "text", content: "」架構與硬體整合開發。" }
+					]
+				},
+				{
+					parts: [
+						{ type: "text", content: "主導「" },
+						{ type: "link", content: "廚事寶智慧廚電", url: "/project/link-home" },
+						{ type: "text", content: "」等 IoT 裝置 App 開發，處理 BLE / BluFi 藍牙通訊協定並優化斷線重連機制，使硬體串接成功率提升至 90% 以上。" }
+					]
+				},
+				{
+					text: "在確保系統流暢度的前提下進行跨平台技術選型與重構，為團隊縮減後續 50% 以上之開發與維護成本。"
 				}
 			]
 		},
@@ -254,6 +308,18 @@ const zhTW = {
 				{
 					text: "與警政署合作專案，使用 Kotlin 開發 App，實現網路封包與 UI 行為側錄與分析。"
 				}
+			],
+			resumeDescription: [
+				{
+					parts: [
+						{ type: "text", content: "參與產學合作擔任實習工程師，使用 Java、Kotlin 與 Flutter 開發食藥署「" },
+						{ type: "link", content: "移動FDA", url: "/project/fda" },
+						{ type: "text", content: "」（離線稽查與電子簽名）及「台達機械助手」等智慧應用。" }
+					]
+				},
+				{
+					text: "參與「Dr.Voice 嗓音衛教」、「口腔衛教系統」及警政署合作專案，負責行動端開發、藍牙/IoT 裝置整合與網路封包/UI 行為側錄分析。"
+				}
 			]
 		}
 	],
@@ -270,7 +336,7 @@ const zhTW = {
 			features: [
 				"SCI 國際期刊發表",
 				"多任務學習 (Multi-task Learning)",
-				"動作質量評估與指導系統"
+				"動作品質評估與指導系統"
 			],
 			achievements: [
 				"獲國際頂尖期刊 Applied Soft Computing 錄取並刊登",
@@ -945,7 +1011,178 @@ const zhTW = {
 			}
 		}
 	],
-	resume: {},
+	resume: {
+		biography:
+			"全端工程師，專長涵蓋 Flutter、Android 原生開發、React、Go 與雲端基礎架構，具備從需求分析、系統架構規劃、跨系統整合至正式上線與維運的完整產品交付經驗。\n" +
+			"擁有資訊工程碩士學位，具 AI 影像辨識與深度學習研究經驗，曾發表 SCI 國際期刊論文，並兩度獲得聯發科技「智在家鄉」數位創新競賽獎項。",
+		technicalSkills: [
+			{ category: "Mobile", items: [{ name: "Flutter", bold: true }, { name: "Kotlin", bold: true }, { name: "Java", bold: true }, { name: "Jetpack Compose", bold: false }] },
+			{ category: "Backend", items: [{ name: "Go", bold: true }, { name: "Gin", bold: true }, { name: "GORM", bold: true }, { name: "Flask", bold: false }, { name: "RESTful API", bold: false }, { name: "JWT", bold: false }] },
+			{ category: "Frontend", items: [{ name: "React", bold: true }, { name: "TypeScript", bold: true }, { name: "JavaScript", bold: false }, { name: "LINE LIFF", bold: false }] },
+			{ category: "Database", items: [{ name: "PostgreSQL", bold: true }, { name: "Redis", bold: false }] },
+			{ category: "DevOps", items: [{ name: "Azure", bold: true }, { name: "Linux", bold: true }, { name: "Docker", bold: true }, { name: "Docker Compose", bold: true }, { name: "Nginx", bold: true }, { name: "GitHub Actions", bold: true }, { name: "GCP", bold: false }, { name: "CI/CD", bold: false }] },
+			{ category: "Architecture", items: [{ name: "Clean Architecture", bold: false }, { name: "MVVM", bold: false }, { name: "MVP", bold: false }] },
+			{ category: "AI", items: [{ name: "Python", bold: false }, { name: "Deep Learning", bold: false }, { name: "Computer Vision", bold: false }, { name: "ST-GCN", bold: false }] },
+			{ category: "IoT", items: [{ name: "BLE", bold: false }, { name: "BluFi", bold: false }] },
+			{ category: "Testing", items: [{ name: "Unit Testing", bold: false }, { name: "Appium", bold: false }] },
+		],
+		experience: [
+			{
+				startDate: "2025/10",
+				endDate: "至今",
+				title: "全端工程師｜智聯服務股份有限公司",
+				logo: "/images/experience/ast-logo.png",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "主導" },
+							{ type: "bold", content: "中西醫智慧巡診平台" },
+							{ type: "text", content: "從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立" },
+							{ type: "bold", content: "跨系統自動化服務流程" },
+							{ type: "text", content: "。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "建置 Docker Compose、Nginx 與 GitHub Actions " },
+							{ type: "bold", content: "CI/CD 自動化部署流程" },
+							{ type: "text", content: "，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "開發" },
+							{ type: "link", content: "新竹攻城獅官方 App", url: "/project/lioneers-ast", bold: true },
+							{ type: "text", content: "，整合會員、活動與門票服務，服務上千名活躍用戶。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "開發 " },
+							{ type: "bold", content: "LINE LIFF 課程報名系統" },
+							{ type: "text", content: "，將傳統人工詢問與登記流程數位化與自動化。" }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2025/03",
+				endDate: "2025/09",
+				title: "App 工程師｜艾捷科技有限公司",
+				logo: "/images/experience/ajie-logo.png",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "基於開源專案 " },
+							{ type: "bold", content: "Chromium" },
+							{ type: "text", content: " 原始碼進行客製化 Android 瀏覽器開發與功能調校。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "使用 Java 撰寫 Android 單元測試，達成 " },
+							{ type: "bold", content: "50% 以上的測試覆蓋率" },
+							{ type: "text", content: "，提升程式碼品質與系統穩定性。" }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2023/11",
+				endDate: "2025/02",
+				title: "App 工程師｜發條橘子科技股份有限公司",
+				logo: "/images/experience/cwo-logo.jpg",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "擔任 App 團隊主要開發者，交付" },
+							{ type: "bold", content: "超過 5 款應用" },
+							{ type: "text", content: "，涵蓋手機、TV 與車用載具，並參與 " },
+							{ type: "link", content: "EMS 能源管理系統", url: "/project/ems" },
+							{ type: "text", content: "架構設計與硬體整合。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "主導" },
+							{ type: "link", content: "廚事寶智慧廚電", url: "/project/link-home" },
+							{ type: "text", content: "等 IoT 裝置 App 開發，整合 BLE / BluFi 通訊協定並優化斷線重連機制，使硬體串接成功率提升至 " },
+							{ type: "bold", content: "90% 以上" },
+							{ type: "text", content: "。" }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "進行跨平台技術選型與系統重構，在維持系統流暢度的前提下，降低團隊後續 " },
+							{ type: "bold", content: "50% 以上的開發與維護成本" },
+							{ type: "text", content: "。" }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2020/09",
+				endDate: "2023/07",
+				title: "實習工程師｜國立臺中科技大學",
+				logo: "/images/experience/nutc-logo.jpg",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "參與產學合作，使用 Java、Kotlin 與 Flutter 開發食藥署「" },
+							{ type: "link", content: "移動 FDA", url: "/project/fda" },
+							{ type: "text", content: "」（離線稽查與電子簽名）及「台達機械助手」等智慧應用。" }
+						]
+					},
+					{
+						text: "參與 Dr. Voice 嗓音衛教、口腔衛教系統及警政署合作專案，負責行動端開發、藍牙與 IoT 裝置整合，以及網路封包與 UI 行為側錄分析。"
+					}
+				]
+			}
+		],
+		education: [
+			{
+				title: "國立臺中科技大學",
+				department: "資訊工程碩士",
+				degree: "",
+				startDate: "2021/09",
+				endDate: "2023/07",
+				logo: "/images/education/nutc-logo.jpg",
+				bullets: ["研究領域：深度學習、電腦視覺、人體動作辨識、ST-GCN。"]
+			},
+			{
+				title: "國立臺中科技大學",
+				department: "資訊工程學士",
+				degree: "",
+				startDate: "2017/09",
+				endDate: "2021/06",
+				logo: "/images/education/nutc-logo.jpg",
+				bullets: []
+			}
+		],
+		publications: [
+			{
+				typeLabel: "SCI 國際期刊論文",
+				description: "延伸碩士論文核心演算法並發表於 Elsevier Applied Soft Computing (2024)。提出結合人體運動科學的多任務時空圖卷積網路（ST-GCN）架構，應用於健身動作分類與動作品質量化評估，並於健身房實測資料集驗證模型效能。"
+			},
+			{
+				typeLabel: "碩士學位論文",
+				description: "針對傳統 CNN 影像分析易受光線與背景干擾的問題，提出「五大動力鏈（5PKC）」骨架分區演算法，結合時空圖卷積網路（ST-GCN）分析三維骨架時空關聯性，實現排除背景雜訊的居家健身動作辨識與正確性評估原型。"
+			},
+			{
+				typeLabel: "國際研討會論文",
+				description: "探討將五大動力鏈（5PKC）骨架分區策略應用於時空圖卷積網路（ST-GCN），以優化居家健身動作辨識並降低背景雜訊干擾，並與現有方法進行實驗比較。"
+			}
+		],
+		awardDescriptions: {
+			"2026": "運用 AI 語音辨識與遊戲化學習設計，打造本土語言數位學習平台，推動母語教育與文化傳承。",
+			"2022": "整合 AI 口腔影像辨識、Flutter App 與 Go 後端服務，打造數位口腔衛教系統，協助改善偏鄉醫療衛教資源不足的問題。"
+		}
+	},
 	seo: [
 		{
 			page: "home",

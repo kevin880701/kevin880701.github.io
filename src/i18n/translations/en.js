@@ -38,7 +38,7 @@ const en = {
 			{ name: "Level B technician for computer software application", issuer: "Workforce Development Agency, MOL" },
 			{ name: "ANDES Embedded System Developer Certification", issuer: "Andes Technology" },
 			{ name: "Professional Vocabulary Quotient Credential (PVQC)", issuer: "GLAD" },
-			{ name: "IPAS IoT Application Engineer - Primary", issuer: "Ministry of Economic Affairs" },
+			{ name: "iPAS IoT Application Engineer - Primary", issuer: "Ministry of Economic Affairs" },
 		],
 	
 		socials: [
@@ -183,6 +183,9 @@ const en = {
 	                text: "Served as a full-stack engineer, responsible for maintaining and developing cross-platform mobile, Web, and backend systems."
 	            },
 	            {
+	                text: "Led full-stack architecture and development of the \"Smart TCM-Western Medicine Ward Round Platform\", integrating frontend-backend data flows, RESTful APIs, and database design."
+	            },
+	            {
 	                text: "Developed the LINE LIFF course registration system, replacing manual inquiry and registration processes."
 	            },
 	            {
@@ -194,6 +197,30 @@ const en = {
 	            },
 	            {
 	                text: "Responsible for service containerization and cloud environment deployment, building automated update processes to ensure the convenience of system maintenance."
+	            }
+	        ],
+	        resumeDescription: [
+	            {
+	                text: "Full-Stack Engineer responsible for developing and maintaining cross-platform mobile Apps (Flutter), Web frontends (React / TypeScript), and backend services (Go / PostgreSQL)."
+	            },
+	            {
+	                text: "Led the Smart TCM-Western Medicine Ward Round Platform from requirements analysis and system architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database."
+	            },
+	            {
+	                text: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish automated cross-system workflows."
+	            },
+	            {
+	                parts: [
+	                    { type: "text", content: "Developed the official App for " },
+	                    { type: "link", content: "Hsinchu Lioneers", url: "/project/lioneers-ast" },
+	                    { type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users smoothly across iOS and Android." }
+	                ]
+	            },
+	            {
+	                text: "Built a LINE LIFF course registration system, digitizing and automating manual inquiry and enrollment workflows."
+	            },
+	            {
+	                text: "Built Docker Compose, Nginx, and GitHub Actions CI/CD pipelines, and managed Azure / GCP cloud infrastructure, database migrations, and production operations."
 	            }
 	        ]
 	    },
@@ -208,6 +235,14 @@ const en = {
 	            },
 	            {
 	                text: "Wrote Android Unit Tests using Java, achieving over 50% test coverage to ensure code quality and stability."
+	            }
+	        ],
+	        resumeDescription: [
+	            {
+	                text: "Customized and maintained an Android browser based on the open-source Chromium codebase."
+	            },
+	            {
+	                text: "Implemented Android Unit Tests in Java, achieving over 50% test coverage to ensure code quality and stability."
 	            }
 	        ]
 	    },
@@ -225,6 +260,25 @@ const en = {
 	            },
 	            {
 	                text: "Conducted technology selection and refactoring while ensuring system fluency, completing cross-platform programming, reducing development and maintenance costs for the team by over 50%."
+	            }
+	        ],
+	        resumeDescription: [
+	            {
+	                parts: [
+	                    { type: "text", content: "Lead App developer delivering 5+ cross-platform apps across mobile, TV, and in-vehicle devices, and contributed to " },
+	                    { type: "link", content: "EMS Energy Management System", url: "/project/ems" },
+	                    { type: "text", content: " architecture and hardware integration." }
+	                ]
+	            },
+	            {
+	                parts: [
+	                    { type: "text", content: "Led IoT smart appliance App development (" },
+	                    { type: "link", content: "LinkHome Smart Kitchen", url: "/project/link-home" },
+	                    { type: "text", content: "), handling BLE / BluFi protocols and reconnection logic to boost hardware pairing success rate above 90%." }
+	                ]
+	            },
+	            {
+	                text: "Drove cross-platform technology selection and refactoring while preserving UI fluency, cutting ongoing development and maintenance costs by over 50%."
 	            }
 	        ]
 	    },
@@ -252,6 +306,18 @@ const en = {
 	            },
 	            {
 	                text: "Collaborated with the National Police Agency on a project, using Kotlin to develop an App to intercept and analyze network packets and UI behavior."
+	            }
+	        ],
+	        resumeDescription: [
+	            {
+	                parts: [
+	                    { type: "text", content: "Industry-academia intern engineer using Java, Kotlin, and Flutter to build FDA's " },
+	                    { type: "link", content: "Mobile FDA", url: "/project/fda" },
+	                    { type: "text", content: " (offline inspection & e-signature) and the \"Delta Robot Assistant\"." }
+	                ]
+	            },
+	            {
+	                text: "Contributed to \"Dr. Voice\", \"Dental Guard\", and a National Police Agency project, handling mobile development, BLE/IoT integration, and packet/UI behavior analysis."
 	            }
 	        ]
 	    }
@@ -755,7 +821,178 @@ const en = {
 	        }
 	    }
 	],
-	resume: {},
+	resume: {
+		biography:
+			"Full-Stack Engineer specializing in Flutter, native Android, React, Go, and cloud infrastructure, with end-to-end product delivery experience from requirements analysis and system architecture design to cross-system integration and production operations.\n" +
+			"Holds a Master's degree in Computer Science with research experience in AI computer vision and deep learning, an SCI journal publication, and two MediaTek \"Genius for Home\" awards.",
+		technicalSkills: [
+			{ category: "Mobile", items: [{ name: "Flutter", bold: true }, { name: "Kotlin", bold: true }, { name: "Java", bold: true }, { name: "Jetpack Compose", bold: false }] },
+			{ category: "Backend", items: [{ name: "Go", bold: true }, { name: "Gin", bold: true }, { name: "GORM", bold: true }, { name: "Flask", bold: false }, { name: "RESTful API", bold: false }, { name: "JWT", bold: false }] },
+			{ category: "Frontend", items: [{ name: "React", bold: true }, { name: "TypeScript", bold: true }, { name: "JavaScript", bold: false }, { name: "LINE LIFF", bold: false }] },
+			{ category: "Database", items: [{ name: "PostgreSQL", bold: true }, { name: "Redis", bold: false }] },
+			{ category: "DevOps", items: [{ name: "Azure", bold: true }, { name: "Linux", bold: true }, { name: "Docker", bold: true }, { name: "Docker Compose", bold: true }, { name: "Nginx", bold: true }, { name: "GitHub Actions", bold: true }, { name: "GCP", bold: false }, { name: "CI/CD", bold: false }] },
+			{ category: "Architecture", items: [{ name: "Clean Architecture", bold: false }, { name: "MVVM", bold: false }, { name: "MVP", bold: false }] },
+			{ category: "AI", items: [{ name: "Python", bold: false }, { name: "Deep Learning", bold: false }, { name: "Computer Vision", bold: false }, { name: "ST-GCN", bold: false }] },
+			{ category: "IoT", items: [{ name: "BLE", bold: false }, { name: "BluFi", bold: false }] },
+			{ category: "Testing", items: [{ name: "Unit Testing", bold: false }, { name: "Appium", bold: false }] },
+		],
+		experience: [
+			{
+				startDate: "2025/10",
+				endDate: "Present",
+				title: "Full-Stack Engineer | Acer Synergy Tech",
+				logo: "/images/experience/ast-logo.png",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "Led the " },
+							{ type: "bold", content: "Smart TCM-Western Medicine Ward Round Platform" },
+							{ type: "text", content: " from requirements analysis and architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish " },
+							{ type: "bold", content: "automated cross-system workflows" },
+							{ type: "text", content: "." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Built Docker Compose, Nginx, and GitHub Actions " },
+							{ type: "bold", content: "CI/CD pipelines" },
+							{ type: "text", content: ", and managed Azure / GCP cloud infrastructure, database migrations, and production operations." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Developed the " },
+							{ type: "link", content: "Hsinchu Lioneers Official App", url: "/project/lioneers-ast", bold: true },
+							{ type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Developed a " },
+							{ type: "bold", content: "LINE LIFF course registration system" },
+							{ type: "text", content: ", digitizing and automating manual inquiry and enrollment workflows." }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2025/03",
+				endDate: "2025/09",
+				title: "App Engineer | Ajie Technology",
+				logo: "/images/experience/ajie-logo.png",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "Customized and tuned an Android browser based on the open-source " },
+							{ type: "bold", content: "Chromium" },
+							{ type: "text", content: " codebase." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Implemented Android unit tests in Java, achieving " },
+							{ type: "bold", content: "over 50% test coverage" },
+							{ type: "text", content: " to improve code quality and system stability." }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2023/11",
+				endDate: "2025/02",
+				title: "App Engineer | Clockwork Orange Technology Co., Ltd.",
+				logo: "/images/experience/cwo-logo.jpg",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "Served as lead App developer delivering " },
+							{ type: "bold", content: "5+ applications" },
+							{ type: "text", content: " across mobile, TV, and in-vehicle devices, and contributed to " },
+							{ type: "link", content: "EMS Energy Management System", url: "/project/ems" },
+							{ type: "text", content: " architecture and hardware integration." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Spearheaded IoT appliance App development (" },
+							{ type: "link", content: "LinkHome Smart Kitchen", url: "/project/link-home" },
+							{ type: "text", content: "), integrating BLE / BluFi protocols and optimizing reconnection logic to raise pairing success rate above " },
+							{ type: "bold", content: "90%" },
+							{ type: "text", content: "." }
+						]
+					},
+					{
+						parts: [
+							{ type: "text", content: "Conducted cross-platform technology selection and system refactoring while maintaining UI fluency, reducing ongoing development and maintenance costs by " },
+							{ type: "bold", content: "over 50%" },
+							{ type: "text", content: "." }
+						]
+					}
+				]
+			},
+			{
+				startDate: "2020/09",
+				endDate: "2023/07",
+				title: "Intern Engineer | National Taichung University of Science and Technology",
+				logo: "/images/experience/nutc-logo.jpg",
+				bullets: [
+					{
+						parts: [
+							{ type: "text", content: "Collaborated on industry-academia projects using Java, Kotlin, and Flutter to build FDA's " },
+							{ type: "link", content: "Mobile FDA", url: "/project/fda" },
+							{ type: "text", content: " (offline inspection & e-signature) and \"Delta Robot Assistant\"." }
+						]
+					},
+					{
+						text: "Contributed to Dr. Voice, Dental Guard, and a National Police Agency project, handling mobile development, Bluetooth/IoT integration, and network packet/UI behavior analysis."
+					}
+				]
+			}
+		],
+		education: [
+			{
+				title: "National Taichung University of Science and Technology",
+				department: "M.S. in Computer Science and Information Engineering",
+				degree: "",
+				startDate: "2021/09",
+				endDate: "2023/07",
+				logo: "/images/education/nutc-logo.jpg",
+				bullets: ["Research Areas: Deep Learning, Computer Vision, Human Action Recognition, ST-GCN."]
+			},
+			{
+				title: "National Taichung University of Science and Technology",
+				department: "B.S. in Computer Science and Information Engineering",
+				degree: "",
+				startDate: "2017/09",
+				endDate: "2021/06",
+				logo: "/images/education/nutc-logo.jpg",
+				bullets: []
+			}
+		],
+		publications: [
+			{
+				typeLabel: "SCI Journal Paper",
+				description: "Extended the core thesis algorithm and published in Elsevier Applied Soft Computing (2024). Proposed a multi-task ST-GCN architecture informed by human movement science for fitness action classification and quantitative quality evaluation, validated on real-world gym datasets."
+			},
+			{
+				typeLabel: "Master's Thesis",
+				description: "Addressed lighting and background interference in traditional CNN-based image analysis by proposing a 5PKC skeleton partition strategy with ST-GCN to model 3D spatiotemporal joint correlations for home fitness action recognition and correctness evaluation."
+			},
+			{
+				typeLabel: "International Conference Paper",
+				description: "Applied the 5PKC skeleton partition strategy to ST-GCN for home fitness action recognition to mitigate background noise, and conducted experimental comparisons against existing approaches."
+			}
+		],
+		awardDescriptions: {
+			"2026": "Built a digital indigenous language learning platform using AI speech recognition and gamified learning design to support language education and cultural preservation.",
+			"2022": "Integrated AI oral imaging, Flutter App, and Go backend services to build a digital oral health education system for underserved rural communities."
+		}
+	},
 	seo: [
 		{
 			page: "home",
