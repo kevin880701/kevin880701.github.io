@@ -115,3 +115,132 @@
 		width: 80%;
 	}
 }
+
+/* About 新增區塊：學歷、著作與論文發表、專業證照 */
+.about-section {
+	margin-top: 48px;
+}
+
+.about-section-header {
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: var(--primary-color);
+	border-bottom: 1px solid var(--quaternary-color);
+	padding-bottom: 10px;
+	margin: 0 0 20px 0;
+}
+
+.about-education-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.about-publications-list {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.about-pub-card {
+	display: block;
+	padding: 16px 20px;
+	border: 1px solid var(--quaternary-color);
+	border-radius: 12px;
+	background: #ffffff;
+	text-decoration: none;
+	color: inherit;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-pub-card--clickable:hover,
+.about-pub-card--clickable:focus-visible {
+	border-color: var(--tertiary-color);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+	outline: none;
+}
+
+.about-pub-external-icon {
+	margin-left: auto;
+	font-size: 12px;
+	color: var(--secondary-color);
+}
+
+.about-pub-title {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.5;
+	color: var(--primary-color);
+}
+
+.about-pub-meta {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 6px;
+	font-size: 13px;
+}
+
+.about-pub-year {
+	font-weight: 600;
+	color: var(--primary-color);
+}
+
+.about-pub-type {
+	color: var(--secondary-color);
+}
+
+.about-pub-title {
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.5;
+	color: var(--primary-color);
+}
+
+.about-pub-title a {
+	color: var(--primary-color);
+	text-decoration: none;
+}
+
+.about-pub-title a:hover {
+	color: var(--link-color);
+	text-decoration: underline;
+}
+
+.about-pub-publisher {
+	margin-top: 4px;
+	font-size: 13px;
+	color: var(--secondary-color);
+}
+
+.about-cert-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.about-cert-card {
+	padding: 14px 18px;
+	border: 1px solid var(--quaternary-color);
+	border-radius: 12px;
+	background: #ffffff;
+}
+
+.about-cert-name {
+	font-size: 15px;
+	font-weight: 600;
+	color: var(--primary-color);
+}
+
+.about-cert-issuer {
+	margin-top: 4px;
+	font-size: 13px;
+	color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+	.about-cert-grid {
+		grid-template-columns: 1fr;
+	}
+}

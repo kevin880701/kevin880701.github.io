@@ -32,10 +32,10 @@ const zhTW = {
 
 
 		certifications: [
+			{ name: "iPAS 經濟部物聯網應用工程師-初級", issuer: "經濟部" },
 			{ name: "電腦軟體應用乙級", issuer: "勞動部勞動力發展署技能檢定中心" },
 			{ name: "晶心開發系統技術能力檢定(ANDES)", issuer: "晶心科技" },
 			{ name: "專業英文詞彙能力國際認證(PVQC)", issuer: "GLAD" },
-			{ name: "iPAS 經濟部物聯網應用工程師-初級", issuer: "經濟部" },
 		],
 
 		socials: [
@@ -68,16 +68,15 @@ const zhTW = {
 		},
 
 		experience: {
-			title: "學歷及工作經歷",
+			title: "從系統設計到產品落地",
 			description:
-				"以下是我的專業歷程，從學術研究到業界實踐，在軟體開發領域累積了豐富的經驗。",
+				"全端工程師，具備 iOS／Android 雙平台應用開發、Web 前後端開發、系統架構設計及雲端基礎架構建置能力，能完成從需求分析、技術評估、系統開發、跨系統整合至正式上線與維運的完整產品交付流程。",
 		},
 	},
 	about: {
-		title: "從系統設計到產品落地",
+		title: "專業能力與學術背景",
 		description:
-			"全端工程師，具備 iOS／Android 雙平台應用開發、Web 前後端開發、系統架構設計及雲端基礎架構建置能力，能完成從需求分析、技術評估、系統開發、跨系統整合至正式上線與維運的完整產品交付流程。\n\n" +
-			"擁有資訊工程碩士學位，具 AI 影像辨識與深度學習研究經驗，曾發表多篇學術論文，包含 SCI 國際期刊論文，並兩度獲得聯發科技「智在家鄉」數位創新競賽獎項。"
+			"擁有資訊工程碩士學位，具 AI 影像辨識與深度學習研究經驗，曾發表多篇學術論文，包含 SCI 國際期刊論文，並兩度獲得聯發科技「智在家鄉」數位創新競賽獎項。",
 	},
 	contact: {
 		title: "聯絡與交流",
@@ -88,37 +87,19 @@ const zhTW = {
 		{
 			startDate: "2021/09",
 			endDate: "2023/07",
-			title: "國立台中科技大學",
+			title: "國立臺中科技大學",
 			department: "資訊工程系",
 			degree: "碩士",
 			logo: "/images/education/nutc-logo.jpg",
 			description: [
 				{
 					parts: [
-						{ type: "text", content: "發表碩士論文 " },
-						{ type: "link", content: "《運用 5PKC 骨架分區策略於時空圖卷積網路之健身動作識別》", url: "https://hdl.handle.net/11296/sc5g86" },
-						{ type: "text", content: "：創新引入五大動力鏈（5PKC）策略優化 ST-GCN 深度學習模型，排除背景雜訊，實現高精準度的人體骨架健身動作識別與正確性評估。" }
+						{ type: "text", content: "研究領域：深度學習、電腦視覺、人體動作辨識、ST-GCN。" }
 					]
 				},
 				{
 					parts: [
-						{ type: "text", content: "碩士研究成果發表於國際期刊 " },
-						{ type: "link", content: "《Applied Soft Computing》(2024)", url: "https://www.sciencedirect.com/science/article/abs/pii/S1568494624007373" },
-						{ type: "text", content: "，論文名稱：Human movement science-informed multi-task spatio-temporal graph convolutional networks for fitness action recognition and evaluation。" }
-					]
-				},
-				{
-					parts: [
-						{ type: "text", content: "碩士研究成果發表於 Springer 國際學術叢書 " },
-						{ type: "link", content: "《Advances in Intelligent Systems and Computing》", url: "https://link.springer.com/chapter/10.1007/978-981-99-2287-1_100" },
-						{ type: "text", content: "，論文名稱：Applying 5PKC-Based Skeleton Partition Strategy into Spatio-Temporal Graph Convolution Networks for Fitness Action Recognition。" }
-					]
-				},
-				{
-					parts: [
-						{ type: "text", content: "於 2022 年以開發之「口腔衛教系統」榮獲 " },
-						{ type: "link", content: "聯發科技「智在家鄉」競賽", url: "https://corp.mediatek.tw/corporate-social-responsibility/corporate-social-responsibility-news/two-winners-announced-for-genius-for-home" },
-						{ type: "text", content: "首獎。" }
+						{ type: "text", content: "研究聚焦於人體骨架動作辨識與正確性評估，透過五大動力鏈（5PKC）骨架分區策略優化時空圖卷積網路，並將研究成果發表於國際期刊及學術出版品。" }
 					]
 				}
 			],
@@ -138,19 +119,14 @@ const zhTW = {
 		{
 			startDate: "2017/09",
 			endDate: "2021/06",
-			title: "國立台中科技大學",
+			title: "國立臺中科技大學",
 			department: "資訊工程系",
 			degree: "學士",
 			logo: "/images/education/nutc-logo.jpg",
 			description: [
 				{
 					parts: [
-						{ type: "text", content: "具備扎實的資訊工程基礎，熟悉軟體工程與系統架構設計。" }
-					]
-				},
-				{
-					parts: [
-						{ type: "text", content: "在學期間擔任實習工程師，使用 Java / Kotlin 開發 Android App，並協助 IoT 裝置串接與系統整合。" }
+						{ type: "text", content: "在學期間擔任實習工程師，參與行動應用開發、IoT 裝置串接與系統整合。" }
 					]
 				}
 			],
@@ -302,25 +278,6 @@ const zhTW = {
 			]
 		},
 		{
-			title: "運用 5PKC 的骨架分區策略於時空圖卷積網路優化健身動作識別與正確性評估",
-			englishTitle: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
-			type: "Master's Thesis (碩士論文)",
-			publisher: "國立臺中科技大學 資訊工程系碩士班",
-			year: "2023",
-			authors: ["劉浩然 (Hao-Ran Liu)", "張家瑋 (Jia-Wei Chang)"],
-			link: "https://hdl.handle.net/11296/sc5g86",
-			description: "國立臺中科技大學碩士學位畢業論文。針對傳統卷積神經網路（CNN）影像分析易受光線與背景干擾的缺陷，本研究創新建立「五大動力鏈（5PKC）」骨架分區演算法，透過時空圖卷積網路（ST-GCN）分析三維骨架之時空間關聯性，成功設計出高精準度且能排除背景雜訊的居家健身動作辨識系統原型。",
-			features: [
-				"ST-GCN 時空圖卷積網路",
-				"5PKC 骨架分區策略",
-				"人體動作識別 (Action Recognition)"
-			],
-			achievements: [
-				"完成國立臺中科技大學資訊工程系碩士學位",
-				"建立高效的健身動作骨架分析與優化模型"
-			]
-		},
-		{
 			title: "Applying 5PKC-Based Skeleton Partition Strategy into Spatio-Temporal Graph Convolution Networks for Fitness Action Recognition",
 			englishTitle: "Advances in Intelligent Systems and Computing",
 			type: "Book Chapter / Conference Paper (國際學術叢書/研討會)",
@@ -337,6 +294,25 @@ const zhTW = {
 			achievements: [
 				"研究成果獲國際學術界認可並發表",
 				"成功將動力鏈概念導入圖卷積網路架構"
+			]
+		},
+		{
+			title: "運用 5PKC 的骨架分區策略於時空圖卷積網路優化健身動作識別與正確性評估",
+			englishTitle: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
+			type: "Master's Thesis (碩士論文)",
+			publisher: "國立臺中科技大學 資訊工程系碩士班",
+			year: "2023",
+			authors: ["劉浩然 (Hao-Ran Liu)", "張家瑋 (Jia-Wei Chang)"],
+			link: "https://hdl.handle.net/11296/sc5g86",
+			description: "國立臺中科技大學碩士學位畢業論文。針對傳統卷積神經網路（CNN）影像分析易受光線與背景干擾的缺陷，本研究創新建立「五大動力鏈（5PKC）」骨架分區演算法，透過時空圖卷積網路（ST-GCN）分析三維骨架之時空間關聯性，成功設計出高精準度且能排除背景雜訊的居家健身動作辨識系統原型。",
+			features: [
+				"ST-GCN 時空圖卷積網路",
+				"5PKC 骨架分區策略",
+				"人體動作識別 (Action Recognition)"
+			],
+			achievements: [
+				"完成國立臺中科技大學資訊工程系碩士學位",
+				"建立高效的健身動作骨架分析與優化模型"
 			]
 		}
 	],
@@ -1053,15 +1029,15 @@ const zhTW = {
 		{
 			page: "about",
 			description:
-				"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies.",
-			keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+				"全端工程師劉浩然（Hao-Ran Liu）的個人背景、專業技能、學歷、學術著作與論文發表及專業證照介紹。",
+			keywords: ["劉浩然", "Hao-Ran Liu", "全端工程師", "專業技能", "學歷", "論文發表", "專業證照"],
 		},
 
 		{
 			page: "experience",
 			description:
-				"我的學經歷與專業成就，包含在 Flutter、Go、Android 與 AI 領域的經驗。",
-			keywords: ["劉浩然", "Hao-Ran Liu", "學經歷"],
+				"劉浩然（Hao-Ran Liu）的業界工作經歷、系統架構實踐與專案成果。",
+			keywords: ["劉浩然", "Hao-Ran Liu", "工作經歷", "全端工程師"],
 		},
 
 		{
@@ -1188,6 +1164,11 @@ const zhTW = {
 			exploreProjects: "探索作品",
 			awardsTitle: "競賽得獎成就",
 		},
+		about: {
+			educationTitle: "學歷",
+			publicationsTitle: "著作與論文發表",
+			certificationsTitle: "專業證照",
+		},
 		experience: {
 			pageTitle: "經歷",
 			work: "工作經歷",
@@ -1196,9 +1177,9 @@ const zhTW = {
 		},
 		projects: {
 			pageTitle: "Projects",
-			title: "用程式構築想法，用技術解決問題。",
+			title: "專案作品與技術實踐",
 			description:
-				"在過去的幾年中，我投入了多個專案，從 IoT 應用、AI 影像辨識到企業級系統。每一個專案都代表著一次技術挑戰與成長。這裡不僅僅是成果的展示，更是我解決問題的思路與經驗累積。",
+				"涵蓋行動應用、企業系統、IoT 裝置整合及 AI 影像辨識等領域，透過實際專案展示系統架構設計、技術實作、跨系統整合與產品交付成果。",
 			viewDetails: "查看詳情",
 			viewProject: "查看專案",
 		},

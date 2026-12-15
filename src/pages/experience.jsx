@@ -16,7 +16,6 @@ const Experience = () => {
 		info: INFO,
 		seo: SEO,
 		experience: myExperience,
-		education: myEducation,
 		labels,
 	} = data;
 
@@ -69,26 +68,6 @@ const Experience = () => {
 										<ExperienceItem
 											date={`${item.startDate} - ${item.endDate}`}
 											title={item.title}
-											description={item.description}
-											logo={item.logo}
-										/>
-									</div>
-								))}
-							</div>
-
-							{/* 學歷區塊 */}
-							<div className="experience-section-header" style={{ fontWeight: "bold", fontSize: "1.3rem", color: "#1f2937", marginTop: "30px", borderBottom: "2px solid #e5e7eb", paddingBottom: "8px" }}>
-								{labels.experience.education}
-							</div>
-							<div className="experience-wrapper" style={{ paddingTop: "20px", paddingBottom: "20px" }}>
-								{myEducation.map((item, index) => (
-									<div
-										className="experience-item"
-										key={`edu-${index}`}
-									>
-										<ExperienceItem
-											date={`${item.startDate} - ${item.endDate}`}
-											title={`${item.title} | ${item.department} ${item.degree}`}
 											description={item.description}
 											logo={item.logo}
 										/>

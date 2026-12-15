@@ -31,10 +31,10 @@ const en = {
 		},
 	
 		certifications: [
+			{ name: "iPAS IoT Application Engineer - Primary", issuer: "Ministry of Economic Affairs" },
 			{ name: "Level B technician for computer software application", issuer: "Workforce Development Agency, MOL" },
 			{ name: "ANDES Embedded System Developer Certification", issuer: "Andes Technology" },
 			{ name: "Professional Vocabulary Quotient Credential (PVQC)", issuer: "GLAD" },
-			{ name: "iPAS IoT Application Engineer - Primary", issuer: "Ministry of Economic Affairs" },
 		],
 	
 		socials: [
@@ -68,16 +68,15 @@ const en = {
 		},
 	
 		experience: {
-			title: "Education and Experience",
+			title: "From System Design to Product Delivery",
 			description:
-				"The following is my professional journey, from academic research to industry practice, accumulating extensive experience in the software development field.",
+				"Full-Stack Engineer with expertise in cross-platform iOS / Android app development, Web frontend and backend development, system architecture design, and cloud infrastructure, capable of delivering complete products from requirements analysis, technical evaluation, and system development to cross-system integration, production launch, and operations.",
 		},
 	},
 	about: {
-	    title: "From System Design to Product Delivery",
+	    title: "Technical Expertise & Academic Background",
 	    description:
-	        "Full-Stack Engineer with expertise in cross-platform iOS / Android app development, Web frontend and backend development, system architecture design, and cloud infrastructure, capable of delivering complete products from requirements analysis, technical evaluation, and system development to cross-system integration, production launch, and operations.\n\n" +
-	        "Holds a Master's degree in Computer Science with research experience in AI image recognition and deep learning, having published multiple academic papers including an SCI international journal article, and twice won awards in MediaTek's \"Genius for Home\" digital innovation competition."
+	        "Holds a Master's degree in Computer Science with research experience in AI image recognition and deep learning, having published multiple academic papers including an SCI international journal article, and twice won awards in MediaTek's \"Genius for Home\" digital innovation competition.",
 	},
 	contact: {
 		title: "Get in Touch",
@@ -95,30 +94,12 @@ const en = {
 	        description: [
 	            {
 	                parts: [
-	                    { type: "text", content: "Published Master's thesis " },
-	                    { type: "link", content: "\"Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation\"", url: "https://hdl.handle.net/11296/sc5g86" },
-	                    { type: "text", content: ": Innovatively introduced the Five Principal Kinematic Chains (5PKC) strategy to optimize the ST-GCN deep learning model, eliminating background noise to achieve high-precision human skeleton fitness action recognition and correctness evaluation." }
+	                    { type: "text", content: "Research Areas: Deep Learning, Computer Vision, Human Action Recognition, ST-GCN." }
 	                ]
 	            },
 	            {
 	                parts: [
-	                    { type: "text", content: "Master's research results published in the international journal " },
-	                    { type: "link", content: "\"Applied Soft Computing\" (2024)", url: "https://www.sciencedirect.com/science/article/abs/pii/S1568494624007373" },
-	                    { type: "text", content: ", Title: Human movement science-informed multi-task spatio-temporal graph convolutional networks for fitness action recognition and evaluation." }
-	                ]
-	            },
-	            {
-	                parts: [
-	                    { type: "text", content: "Master's research results published in Springer's international academic book series " },
-	                    { type: "link", content: "\"Advances in Intelligent Systems and Computing\"", url: "https://link.springer.com/chapter/10.1007/978-981-99-2287-1_100" },
-	                    { type: "text", content: ", Title: Applying 5PKC-Based Skeleton Partition Strategy into Spatio-Temporal Graph Convolution Networks for Fitness Action Recognition." }
-	                ]
-	            },
-	            {
-	                parts: [
-	                    { type: "text", content: "Won the first prize in the " },
-	                    { type: "link", content: "MediaTek \"Genius for Home\" Competition", url: "https://corp.mediatek.tw/corporate-social-responsibility/corporate-social-responsibility-news/two-winners-announced-for-genius-for-home" },
-	                    { type: "text", content: " in 2022 by developing the \"Dental Guard\"." }
+	                    { type: "text", content: "Focused on human skeleton action recognition and correctness evaluation, optimizing Spatio-Temporal Graph Convolutional Networks (ST-GCN) via a Five Principal Kinematic Chains (5PKC) partition strategy, with results published in international journals and academic proceedings." }
 	                ]
 	            }
 	        ],
@@ -145,12 +126,7 @@ const en = {
 	        description: [
 	            {
 	                parts: [
-	                    { type: "text", content: "Possess a solid foundation in computer science and engineering, familiar with software engineering and system architecture design." }
-	                ]
-	            },
-	            {
-	                parts: [
-	                    { type: "text", content: "Worked as an intern engineer during undergraduate studies, developed Android Apps using Java / Kotlin, and assisted in IoT device integration and system integration." }
+	                    { type: "text", content: "Worked as an intern engineer during undergraduate studies, participating in mobile application development, IoT device integration, and system integration." }
 	                ]
 	            }
 	        ],
@@ -302,25 +278,6 @@ const en = {
 			]
 		},
 		{
-			title: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
-			englishTitle: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
-			type: "Master's Thesis",
-			publisher: "Master's Program, Dept. of CSIE, National Taichung University of Science and Technology",
-			year: "2023",
-			authors: ["Hao-Ran Liu", "Jia-Wei Chang"],
-			link: "https://hdl.handle.net/11296/sc5g86",
-			description: "Master's thesis for graduation from National Taichung University of Science and Technology. Aiming at the defect that traditional Convolutional Neural Network (CNN) image analysis is easily interfered by light and background, this study innovatively established the \"Five Principal Kinematic Chains (5PKC)\" skeleton partition algorithm. Through the analysis of the spatiotemporal correlation of the 3D skeleton by the Spatio-Temporal Graph Convolutional Network (ST-GCN), a high-precision home fitness action recognition system prototype that can eliminate background noise was successfully designed.",
-			features: [
-				"Spatio-Temporal Graph Convolutional Network (ST-GCN)",
-				"5PKC Skeleton Partition Strategy",
-				"Human Action Recognition"
-			],
-			achievements: [
-				"Completed Master's degree at Dept. of CSIE, NUTC",
-				"Established an efficient fitness action skeleton analysis and optimization model"
-			]
-		},
-		{
 			title: "Applying 5PKC-Based Skeleton Partition Strategy into Spatio-Temporal Graph Convolution Networks for Fitness Action Recognition",
 			englishTitle: "Applying 5PKC-Based Skeleton Partition Strategy into Spatio-Temporal Graph Convolution Networks for Fitness Action Recognition",
 			type: "Book Chapter / Conference Paper",
@@ -337,6 +294,25 @@ const en = {
 			achievements: [
 				"Research results recognized and published by the international academic community",
 				"Successfully introduced the kinematic chain concept into the graph convolutional network architecture"
+			]
+		},
+		{
+			title: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
+			englishTitle: "Using 5PKC-based Skeleton Partition Strategy in Spatio-Temporal Graph Convolution Networks for Optimizing Fitness Action Recognition and Evaluation",
+			type: "Master's Thesis",
+			publisher: "Master's Program, Dept. of CSIE, National Taichung University of Science and Technology",
+			year: "2023",
+			authors: ["Hao-Ran Liu", "Jia-Wei Chang"],
+			link: "https://hdl.handle.net/11296/sc5g86",
+			description: "Master's thesis for graduation from National Taichung University of Science and Technology. Aiming at the defect that traditional Convolutional Neural Network (CNN) image analysis is easily interfered by light and background, this study innovatively established the \"Five Principal Kinematic Chains (5PKC)\" skeleton partition algorithm. Through the analysis of the spatiotemporal correlation of the 3D skeleton by the Spatio-Temporal Graph Convolutional Network (ST-GCN), a high-precision home fitness action recognition system prototype that can eliminate background noise was successfully designed.",
+			features: [
+				"Spatio-Temporal Graph Convolutional Network (ST-GCN)",
+				"5PKC Skeleton Partition Strategy",
+				"Human Action Recognition"
+			],
+			achievements: [
+				"Completed Master's degree at Dept. of CSIE, NUTC",
+				"Established an efficient fitness action skeleton analysis and optimization model"
 			]
 		}
 	],
@@ -863,14 +839,14 @@ const en = {
 		{
 			page: "about",
 			description:
-				"I am a full-stack developer with expertise in Flutter, Android, and Go. I have experience in building scalable, secure, and reliable mobile and web applications using various frameworks and technologies.",
-			keywords: ["Kevin", "Hao-Ran Liu", "Kevin Liu"],
+				"Background, technical skills, education, academic publications, and professional certifications of Full-Stack Software Engineer Hao-Ran Liu (Kevin Liu).",
+			keywords: ["Kevin Liu", "Hao-Ran Liu", "Full-Stack Engineer", "Skills", "Education", "Publications", "Certifications"],
 		},
 		{
 			page: "experience",
 			description:
-				"My education and professional achievements, including experience in Flutter, Go, Android, and AI fields.",
-			keywords: ["Kevin Liu", "Hao-Ran Liu", "Experience", "Education"],
+				"Industry work experience, system architecture practice, and project achievements of Hao-Ran Liu (Kevin Liu).",
+			keywords: ["Kevin Liu", "Hao-Ran Liu", "Work Experience", "Full-Stack Engineer"],
 		},
 		{
 			page: "projects",
@@ -995,6 +971,11 @@ const en = {
 			exploreProjects: "Explore Projects",
 			awardsTitle: "Major Honors & Awards",
 		},
+		about: {
+			educationTitle: "Education",
+			publicationsTitle: "Publications",
+			certificationsTitle: "Certifications",
+		},
 		experience: {
 			pageTitle: "Experience",
 			work: "Work Experience",
@@ -1003,9 +984,9 @@ const en = {
 		},
 		projects: {
 			pageTitle: "Projects",
-			title: "Building ideas with code, solving problems with technology.",
+			title: "Projects & Technical Practice",
 			description:
-				"Over the past few years, I have participated in multiple projects, ranging from IoT applications, AI image recognition, to enterprise-level systems. Every project represents a technical challenge and growth. This is not only a showcase of outcomes but also an accumulation of my problem-solving mindset and experience.",
+				"Spanning mobile applications, enterprise systems, IoT device integration, and AI image recognition, showcasing system architecture design, implementation, cross-system integration, and product delivery.",
 			viewDetails: "View Details",
 			viewProject: "View Project",
 		},

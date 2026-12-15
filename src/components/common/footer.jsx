@@ -21,10 +21,10 @@ const Footer = () => {
 							<Link to={localizedPath("/about")}>{nav.about}</Link>
 						</li>
 						<li className="footer-nav-link-item">
-							<Link to={localizedPath("/projects")}>{nav.projects}</Link>
+							<Link to={localizedPath("/experience")}>{nav.experience}</Link>
 						</li>
 						<li className="footer-nav-link-item">
-							<Link to={localizedPath("/experience")}>{nav.experience}</Link>
+							<Link to={localizedPath("/projects")}>{nav.projects}</Link>
 						</li>
 						<li className="footer-nav-link-item">
 							<Link to={localizedPath("/contact")}>{nav.contact}</Link>

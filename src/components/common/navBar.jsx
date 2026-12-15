@@ -35,21 +35,21 @@ const NavBar = (props) => {
 							</li>
 							<li
 								className={
-									active === "projects"
-										? "nav-item active"
-										: "nav-item"
-								}
-							>
-								<Link to={localizedPath("/projects")}>{nav.projects}</Link>
-							</li>
-							<li
-								className={
 									active === "experience"
 										? "nav-item active"
 										: "nav-item"
 								}
 							>
 								<Link to={localizedPath("/experience")}>{nav.experience}</Link>
+							</li>
+							<li
+								className={
+									active === "projects"
+										? "nav-item active"
+										: "nav-item"
+								}
+							>
+								<Link to={localizedPath("/projects")}>{nav.projects}</Link>
 							</li>
 							<li
 								className={
