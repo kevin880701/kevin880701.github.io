@@ -191,9 +191,7 @@
 	}
 
 	.homepage-first-area-right-side {
-		width: 100%;
-		justify-content: center;
-		order: 2;
+		display: none;
 	}
 
 	.homepage-image-container {

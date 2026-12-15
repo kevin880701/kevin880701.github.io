@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T03:07:51.421Z",
+  "generatedAt": "2026-12-15T03:41:13.300Z",
   "hashes": {
     "ssot": "cdae03def51e31b9bcd00d0d7fe0f0a82bf5686ba1b81cf2005158203fe8fdd3",
     "adapter": "d3379beaeb88e8dc6cef4741a26ab18f634b85dfa69bd611f3e574f751a840c1",
-    "zhTW": "0b3f089d89ded77baaf67d196d2ab87af3760587ac4ef9931a04dc8150ffe209",
-    "en": "fa40512ec00d5b4d5e89213ce48dff618c37a733479d31aae539014d855d7804",
+    "zhTW": "a0361d1bd03bc0e242273fe7fd91a9e64ee9b92298bfc656a30cece2973251af",
+    "en": "a88f68a62212ad596596ea0ff2aa0e184c9afe3c76a633dc75ac29e30b02abd3",
     "generator": "8034b69f22689d571155c48dc0788903ea9e81bcd20ddee7695ef3f7ab3bd4f9",
     "avatar": "db2558fa06293cdd38c6edbf0665a0799d6120a6fc99ecf7accf96a3d0c8157e",
-    "zhPdf": "30d024706a66c6699168ba1f41e68ff7c851600013957fa40db6c3cca968027d",
-    "enPdf": "cdfa6ee51f8e10dbed63176e410d99c4d9156af1bbe467dd0bb20e18425e7b55"
+    "zhPdf": "1bc47e5d54452cc5ae579be19cc045a0f5d28afc6fe378c69098e9b5fac6443b",
+    "enPdf": "e4679aacd98858ad4021e5968d78b86fbea1d417ef5644fcbdec516fae72fd50"
   }
 }
