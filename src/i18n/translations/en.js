@@ -1003,6 +1003,13 @@ const en = {
 			experience: "Experience",
 			contact: "Contact",
 		},
+		mobileNav: {
+			home: "Home",
+			about: "About",
+			experience: "Exp",
+			projects: "Projects",
+			contact: "Contact",
+		},
 		common: {
 			followOn: "Follow on",
 		},

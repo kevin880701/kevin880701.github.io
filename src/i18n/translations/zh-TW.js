@@ -1196,6 +1196,13 @@ const zhTW = {
 			experience: "Experience",
 			contact: "Contact",
 		},
+		mobileNav: {
+			home: "首頁",
+			about: "關於",
+			experience: "經歷",
+			projects: "專案",
+			contact: "聯絡",
+		},
 		common: {
 			followOn: "Follow on",
 		},

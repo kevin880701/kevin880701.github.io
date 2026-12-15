@@ -22,9 +22,19 @@
 	color: var(--link-color);
 }
 
-@media (max-width: 600px) {
-	.language-switcher {
-		right: 16px;
-		bottom: 16px;
+.language-switcher--inline {
+	position: static;
+	right: auto;
+	bottom: auto;
+	height: 36px;
+	min-width: 48px;
+	padding: 0 12px;
+	font-size: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 768px) {
+	.language-switcher:not(.language-switcher--inline) {
+		display: none;
 	}
 }

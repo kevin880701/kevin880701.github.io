@@ -122,5 +122,41 @@
   }
 }
 
+@media (max-width: 768px) {
+  .content-wrapper {
+    max-width: 100%;
+    padding: 0 18px;
+    box-sizing: border-box;
+  }
+
+  .title {
+    font-size: clamp(30px, 7.5vw, 36px);
+    line-height: 1.25;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #3f3f46;
+    overflow-wrap: anywhere;
+  }
+
+  .about-logo-container,
+  .experience-logo-container,
+  .projects-logo-container,
+  .contact-logo-container,
+  .homepage-logo-container {
+    display: none !important;
+  }
+
+  .about-container,
+  .experience-main-container,
+  .projects-container,
+  .contact-container,
+  .homepage-container {
+    padding-top: 76px !important;
+  }
+}
+
 
 

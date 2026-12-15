@@ -45,19 +45,29 @@
 	text-align: right;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
 	.footer {
 		flex-direction: column;
-		height: 85px;
+		justify-content: center;
+		height: auto;
+		margin-top: 32px;
+		padding-top: 20px;
+		padding-bottom: calc(96px + env(safe-area-inset-bottom));
+		border-top: 1px solid var(--quaternary-color);
 	}
 
 	.footer-links {
-		display: flex;
-		width: 100%;
-		justify-content: center;
+		display: none;
 	}
 
-	.footer-nav-link-list {
+	.footer-credits {
+		flex-basis: 100%;
 		width: 100%;
+	}
+
+	.footer-credits-text {
+		text-align: center;
+		font-size: 13px;
+		color: var(--secondary-color);
 	}
 }
