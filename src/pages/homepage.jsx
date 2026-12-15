@@ -75,24 +75,77 @@ const Homepage = () => {
 			<div className="page-content">
 				<NavBar active="home" />
 				<div className="content-wrapper">
-					<div className="homepage-logo-container">
-						<div style={logoStyle}>
-							<Logo width={logoSize} link={false} />
-						</div>
-					</div>
-
 					<div className="homepage-container">
 						<div className="homepage-first-area">
 							<div className="homepage-first-area-left-side">
+								<div className="homepage-logo-container">
+									<div style={logoStyle}>
+										<Logo width={logoSize} link={false} />
+									</div>
+								</div>
+
 								<div className="title homepage-title">
 									{INFO.homepage.title}
 								</div>
+
+								{INFO.homepage.subtitle && (
+									<div className="homepage-role-subtitle">
+										{INFO.homepage.subtitle}
+									</div>
+								)}
 
 								{INFO.homepage.description && (
 									<div className="subtitle homepage-subtitle">
 										{INFO.homepage.description}
 									</div>
 								)}
+
+								<div className="homepage-cta-group">
+									<a
+										href={language === "en" ? "/resume.en.pdf" : "/resume.zh-TW.pdf"}
+										target="_blank"
+										rel="noreferrer"
+										className="homepage-cta-primary"
+										title={labels.home.downloadResume}
+										download
+									>
+										<FontAwesomeIcon
+											icon={faFilePdf}
+											className="homepage-cta-icon"
+										/>
+										<span>{labels.home.downloadResume}</span>
+									</a>
+
+									<Link
+										to={localizedPath("/projects")}
+										className="homepage-cta-secondary"
+										title={labels.home.exploreProjects}
+									>
+										<span>{labels.home.exploreProjects}</span>
+										<FontAwesomeIcon
+											icon={faArrowRight}
+											className="homepage-cta-icon"
+										/>
+									</Link>
+								</div>
+
+								<div className="homepage-socials">
+									{INFO.socials.map((social, index) => (
+										<a
+											key={index}
+											href={social.url}
+											target="_blank"
+											rel="noreferrer"
+											title={social.name}
+										>
+											<img
+												src={social.logo}
+												alt={social.name}
+												className="homepage-social-icon"
+											/>
+										</a>
+									))}
+								</div>
 							</div>
 
 							<div className="homepage-first-area-right-side">
@@ -106,52 +159,6 @@ const Homepage = () => {
 									</div>
 								</div>
 							</div>
-						</div>
-
-
-						<div className="homepage-socials">
-							{INFO.socials.map((social, index) => (
-								<a
-									key={index}
-									href={social.url}
-									target="_blank"
-									rel="noreferrer"
-									title={social.name}
-								>
-									<img
-										src={social.logo}
-										alt={social.name}
-										className="homepage-social-icon"
-									/>
-								</a>
-							))}
-
-							<a
-								href={language === "en" ? "/resume.en.pdf" : "/resume.zh-TW.pdf"}
-								target="_blank"
-								rel="noreferrer"
-								className="homepage-resume-button"
-								title={labels.home.downloadResume}
-								download
-							>
-								<FontAwesomeIcon
-									icon={faFilePdf}
-									className="homepage-resume-icon"
-								/>
-								<span className="homepage-resume-text">{labels.home.downloadResume}</span>
-							</a>
-
-							<Link
-								to={localizedPath("/projects")}
-								className="homepage-resume-button"
-								title={labels.nav?.projects || "作品集"}
-							>
-								<span className="homepage-resume-text">{labels.nav?.projects || "作品集"}</span>
-								<FontAwesomeIcon
-									icon={faArrowRight}
-									className="homepage-resume-icon"
-								/>
-							</Link>
 						</div>
 
 						{INFO.awards && INFO.awards.length > 0 && (

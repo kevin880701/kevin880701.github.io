@@ -61,8 +61,10 @@ const en = {
 		],
 	
 		homepage: {
-			title: "Full-Stack Engineer with experience across Web, Cross-Platform Mobile Apps, Backend, and AI integration.",
-			description: "",
+			title: "Full-Stack Software Engineer",
+			subtitle: "",
+			description:
+				"Mobile Apps, Web Systems, System Architecture, Cloud Infrastructure, and AI Integration.",
 		},
 	
 		experience: {
@@ -990,6 +992,7 @@ const en = {
 		},
 		home: {
 			downloadResume: "Download Resume",
+			exploreProjects: "Explore Projects",
 			awardsTitle: "Major Honors & Awards",
 		},
 		experience: {

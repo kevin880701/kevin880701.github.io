@@ -62,8 +62,9 @@ const zhTW = {
 		],
 
 		homepage: {
-			title: "全端工程師，具備網頁、跨平台 APP、後端與 AI 整合能力。",
-			description: "",
+			title: "全端工程師",
+			subtitle: "Full-Stack Software Engineer",
+			description: "行動應用、Web 系統、系統架構、雲端基礎架構與 AI 應用整合。",
 		},
 
 		experience: {
@@ -1168,7 +1169,7 @@ const zhTW = {
 				{ name: "Docker Compose", icon: "/icons/docker_icon.png" },
 				{ name: "Github Action 自動化部署", icon: "/icons/github_action_icon.png" },
 				{ name: "GCP", icon: "/icons/gcp_icon.svg" }
-			]
+			] 
 		}
 	],
 	labels: {
@@ -1183,7 +1184,8 @@ const zhTW = {
 			followOn: "Follow on",
 		},
 		home: {
-			downloadResume: "下載簡歷",
+			downloadResume: "下載履歷",
+			exploreProjects: "探索作品",
 			awardsTitle: "競賽得獎成就",
 		},
 		experience: {
