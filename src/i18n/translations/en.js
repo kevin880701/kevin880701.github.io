@@ -80,9 +80,9 @@ const en = {
 	        "Holds a Master's degree in Computer Science with research experience in AI image recognition and deep learning, having published multiple academic papers including an SCI international journal article, and twice won awards in MediaTek's \"Genius for Home\" digital innovation competition."
 	},
 	contact: {
-		title: "Contact me, looking forward to any cooperation and communication opportunities",
+		title: "Get in Touch",
 		description:
-			"Thank you for your interest in my background. Whether you are looking for cooperation, technical communication, or have any questions, you are welcome to contact me via email at any time: kn880701@gmail.com. I will reply to your message as soon as possible. Thank you again for visiting, looking forward to communicating with you!",
+			"Feel free to reach out to discuss career opportunities, project collaborations, or technical topics through the channels below.",
 	},
 	education: [
 	    {
