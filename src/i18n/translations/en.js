@@ -31,7 +31,7 @@ const en = {
 		},
 	
 		certifications: [
-			{ name: "iPAS IoT Application Engineer - Primary", issuer: "Ministry of Economic Affairs" },
+			{ name: "iPAS IoT Application Engineer", issuer: "Ministry of Economic Affairs" },
 			{ name: "Level B technician for computer software application", issuer: "Workforce Development Agency, MOL" },
 			{ name: "ANDES Embedded System Developer Certification", issuer: "Andes Technology" },
 			{ name: "Professional Vocabulary Quotient Credential (PVQC)", issuer: "GLAD" },
@@ -320,22 +320,62 @@ const en = {
 		{
 			slug: "tcm-smart-patrol",
 			title: "Smart TCM & Western Medicine Patrol Platform",
-			description: "Built with Go backend, React / TypeScript admin portal, and PostgreSQL, integrating LINE Login and third-party ride-hailing APIs for visit scheduling, task status sync, and Azure cloud operations.",
+			description: "A smart management platform built for medical patrol services, integrating visit scheduling, physician dispatch, task status tracking, and automated notifications to digitalize and streamline field operations.",
 			descriptions: [
-				"[Background & Goal] Built a smart patrol and dispatch management platform to support medical visit scheduling, vehicle dispatch, real-time task status synchronization, and notifications.",
-				"[Role & Responsibilities] Core Full-Stack Engineer responsible for Go backend service architecture, React / TypeScript admin portal development, PostgreSQL data layer, and cloud deployment.",
-				"[Architecture & Tech Stack] Go RESTful API & scheduling workers; React + TypeScript management portal; PostgreSQL database; LINE Login authentication.",
-				"[Technical Challenges & Solutions] Designed task status synchronization and notification mechanisms to handle asynchronous state transitions between visit schedules and third-party dispatch.",
-				"[Integration & DevOps] Integrated third-party ride-hailing APIs; established CI/CD and containerized deployment using Docker Compose, Nginx, and GitHub Actions on Microsoft Azure, including data migration and maintenance.",
-				"[Confirmed Outcomes] Delivered an end-to-end production management platform (detailed quantitative metrics pending confirmation; client portal screenshots omitted for confidentiality).",
+				"The Smart TCM & Western Medicine Patrol Platform is an integrated management system for medical patrols and field dispatch. It provides clinic, staff, physician, visit order, and calendar management, and connects with third-party ride-hailing services to unify visit scheduling, transportation arrangements, and task execution in a single platform.",
+				"I led the end-to-end development lifecycle from requirements analysis and system architecture design to full-stack implementation and production launch. The system uses Go for backend services, React and TypeScript for the management portal, and PostgreSQL for data storage, integrating LINE Login, third-party ride-hailing APIs, task status synchronization, and automated notifications.",
+				"For deployment and operations, the platform is containerized with Docker Compose, served behind Nginx as a reverse proxy, and automated with GitHub Actions CI/CD pipelines for production deployment, database migrations, and ongoing maintenance on Microsoft Azure.",
+			],
+			features: [
+				"Go backend RESTful API development",
+				"React / TypeScript management portal",
+				"PostgreSQL database design",
+				"LINE Login and third-party service integration",
+				"Visit scheduling and transportation dispatch",
+				"Task status synchronization and automated notifications",
+				"Docker containerized deployment",
+				"GitHub Actions CI/CD automation",
+				"Azure cloud infrastructure and operations",
+			],
+			achievements: [
+				"Delivered end-to-end system from requirements analysis to production launch",
+				"Built an integrated platform for medical patrols and transportation dispatch",
+				"Automated visit scheduling, ride-hailing, and task notifications",
+				"Established a maintainable and extensible full-stack system architecture",
+				"Implemented a complete cloud deployment and automated operations workflow",
 			],
 			media: {
 				videos: [],
-				images: [],
+				images: [
+					{
+						src: "/images/tcm-smart-patrol-login.png",
+						caption: "LINE Login & Portal Entry",
+					},
+					{
+						src: "/images/tcm-smart-patrol-patient-home.png",
+						caption: "Patient Home: Recent Visits & Events",
+					},
+					{
+						src: "/images/tcm-smart-patrol-staff-home.png",
+						caption: "Medical Staff Home: Visits & Ride-Hailing Overview",
+					},
+					{
+						src: "/images/tcm-smart-patrol-dispatch.png",
+						caption: "Ride-Hailing Dispatch: Pickup Location & Time",
+					},
+					{
+						src: "/images/tcm-smart-patrol-director-order.png",
+						caption: "Clinic Director: Visit Creation, Physician & Dispatch Assignment",
+					},
+					{
+						src: "/images/tcm-smart-patrol-admin-home.png",
+						caption: "Admin Home: Visits & LINE Notification Overview",
+					},
+				],
 			},
 			logo: "/icons/code_icon.svg",
 			technologies: ["Go", "React", "TypeScript", "PostgreSQL", "LINE Login", "Docker Compose", "Nginx", "GitHub Actions", "Azure"],
-			linkText: "View Project Details",
+			linkText: "View Project",
 			link: "",
 			showResume: false,
 		},

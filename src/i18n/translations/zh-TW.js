@@ -32,7 +32,7 @@ const zhTW = {
 
 
 		certifications: [
-			{ name: "iPAS 經濟部物聯網應用工程師-初級", issuer: "經濟部" },
+			{ name: "iPAS 經濟部物聯網應用工程師", issuer: "經濟部" },
 			{ name: "電腦軟體應用乙級", issuer: "勞動部勞動力發展署技能檢定中心" },
 			{ name: "晶心開發系統技術能力檢定(ANDES)", issuer: "晶心科技" },
 			{ name: "專業英文詞彙能力國際認證(PVQC)", issuer: "GLAD" },
@@ -320,22 +320,62 @@ const zhTW = {
 		{
 			slug: "tcm-smart-patrol",
 			title: "中西醫智慧巡診平台",
-			description: "整合 Go 後端服務、React / TypeScript 管理平台與 PostgreSQL，串接 LINE 登入與第三方叫車 API，實現診單排程、任務狀態同步與 Azure 雲端自動化部署維運。",
+			description: "為醫療巡診服務打造的智慧管理平台，整合診單排程、醫師交通調度、任務狀態追蹤與通知機制，實現巡診作業數位化與自動化。",
 			descriptions: [
-				"【專案背景與目標】為支援中西醫巡診與外勤調度作業，建置一套涵蓋診單排程、派車調度、任務狀態即時同步與通知機制的智慧巡診管理平台。",
-				"【個人角色與負責範圍】擔任核心全端開發工程師，負責 Go 後端 API 服務設計與實作、React / TypeScript 管理後台開發、PostgreSQL 資料存取，以及雲端部署與維運流程。",
-				"【系統架構與技術堆疊】後端採用 Go 建置 RESTful API 與排程任務；前端採用 React 與 TypeScript 建置管理平台；資料庫使用 PostgreSQL；身分驗證整合 LINE 登入。",
-				"【技術挑戰與解決方式】針對診單排程與第三方叫車狀態的非同步變化，設計任務狀態同步與通知機制，確保管理端與外勤端狀態一致。",
-				"【系統整合與部署維運】完成第三方叫車 API 整合，並使用 Docker Compose、Nginx 與 GitHub Actions 建立 CI/CD 流程，部署至 Azure 雲端環境，執行資料遷移與日常維運。",
-				"【已確認的專案成果】成功交付具備診單排程、派車整合與狀態通知的完整管理平台（詳細量化營運數據待確認，暫不公開客戶後台截圖）。",
+				"中西醫智慧巡診平台是一套整合醫療巡診與外勤調度的管理系統，提供診所、人員、醫師、診單及行事曆等管理功能，並串接第三方叫車服務，將巡診排程、交通安排與任務執行整合至單一平台。",
+				"我負責從需求分析、系統架構設計、前後端開發至正式上線的完整開發流程。系統採用 Go 建構後端服務、React 與 TypeScript 開發管理平台，並使用 PostgreSQL 進行資料管理，整合 LINE 登入、第三方叫車 API、任務狀態同步及自動化通知機制。",
+				"在部署與維運方面，採用 Docker Compose 進行容器化部署，使用 Nginx 作為反向代理，並透過 GitHub Actions 建立 CI/CD 自動化流程，於 Azure 雲端環境完成正式部署、資料庫遷移及系統維運。",
+			],
+			features: [
+				"Go 後端 RESTful API 開發",
+				"React / TypeScript 管理平台",
+				"PostgreSQL 資料庫設計",
+				"LINE 登入與第三方服務整合",
+				"診單排程與交通調度",
+				"任務狀態同步與自動化通知",
+				"Docker 容器化部署",
+				"GitHub Actions CI/CD 自動化",
+				"Azure 雲端基礎架構與維運",
+			],
+			achievements: [
+				"完成從需求分析至正式上線的完整系統交付",
+				"建立醫療巡診與交通調度整合平台",
+				"實現診單排程、叫車及任務通知自動化",
+				"建立可持續維護與擴充的全端系統架構",
+				"建立完整的雲端部署與自動化維運流程",
 			],
 			media: {
 				videos: [],
-				images: [],
+				images: [
+					{
+						src: "/images/tcm-smart-patrol-login.png",
+						caption: "LINE 登入與系統入口",
+					},
+					{
+						src: "/images/tcm-smart-patrol-patient-home.png",
+						caption: "民眾端首頁：最近診單與活動概覽",
+					},
+					{
+						src: "/images/tcm-smart-patrol-staff-home.png",
+						caption: "醫護端首頁：診單與獨立叫車概覽",
+					},
+					{
+						src: "/images/tcm-smart-patrol-dispatch.png",
+						caption: "第三方派車設定：上車地點與時間",
+					},
+					{
+						src: "/images/tcm-smart-patrol-director-order.png",
+						caption: "院長端：建立診單、指派醫師與叫車",
+					},
+					{
+						src: "/images/tcm-smart-patrol-admin-home.png",
+						caption: "管理員端首頁：診單與 LINE 通知概覽",
+					},
+				],
 			},
 			logo: "/icons/code_icon.svg",
 			technologies: ["Go", "React", "TypeScript", "PostgreSQL", "LINE Login", "Docker Compose", "Nginx", "GitHub Actions", "Azure"],
-			linkText: "查看專案詳情",
+			linkText: "查看專案",
 			link: "",
 			showResume: false,
 		},
@@ -1198,7 +1238,7 @@ const zhTW = {
 			screenshot: "截圖",
 		},
 		skills: {
-			title: "專業技能（Skills）",
+			title: "專業技能",
 		},
 		notFound: {
 			title: "Oops!",

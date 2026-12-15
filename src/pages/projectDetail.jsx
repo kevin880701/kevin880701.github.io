@@ -83,6 +83,7 @@ const ProjectDetail = () => {
                                 </div>
                             </div>
 
+                            {(project.media?.images?.length > 0 || project.media?.videos?.length > 0) && (
                             <div className="project-detail-section">
                                 <h2 className="project-detail-section-title">
                                     <FontAwesomeIcon icon={faExternalLinkAlt} className="section-icon" />
@@ -160,14 +161,10 @@ const ProjectDetail = () => {
                                             </div>
                                         )}
 
-                                        {(!project.media?.images?.length && !project.media?.videos?.length) && (
-                                            <div className="no-media">
-                                                <p>{projectLabels.mediaPending}</p>
-                                            </div>
-                                        )}
                                     </div>
                                 </div>
                             </div>
+                            )}
 
                             <div className="project-detail-section">
                                 <h2 className="project-detail-section-title">
