@@ -174,7 +174,7 @@ const en = {
 	                parts: [
 	                    { type: "text", content: "Led the " },
 	                    { type: "bold", content: "Smart TCM-Western Medicine Ward Round Platform" },
-	                    { type: "text", content: " from requirements analysis and architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database." }
+	                    { type: "text", content: " from requirements analysis, system architecture design, and full-stack development to production launch, overseeing overall system planning and feature implementation." }
 	                ]
 	            },
 	            {

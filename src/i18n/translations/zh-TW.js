@@ -174,7 +174,7 @@ const zhTW = {
 					parts: [
 						{ type: "text", content: "主導" },
 						{ type: "bold", content: "中西醫智慧巡診平台" },
-						{ type: "text", content: "從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。" }
+						{ type: "text", content: "從需求分析、系統架構設計、前後端開發至正式上線，負責整體系統規劃與功能實作。" }
 					]
 				},
 				{
