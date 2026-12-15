@@ -19,6 +19,8 @@ const ExperienceItem = (props) => {
 							• {item.parts.map((part, partIndex) => {
 							if (part.type === 'text') {
 								return <span key={partIndex}>{part.content}</span>;
+							} else if (part.type === 'bold') {
+								return <strong key={partIndex}>{part.content}</strong>;
 							} else if (part.type === 'link') {
 								if (part.url.startsWith('/')) {
 									return (
@@ -27,7 +29,8 @@ const ExperienceItem = (props) => {
 											to={localizedPath(part.url)}
 											style={{
 												color: '#0e7490',
-												textDecoration: 'none'
+												textDecoration: 'none',
+												fontWeight: part.bold ? 'bold' : undefined
 											}}
 										>
 											{part.content}
@@ -43,7 +46,8 @@ const ExperienceItem = (props) => {
 										rel="noopener noreferrer"
 										style={{
 											color: '#0e7490',
-											textDecoration: 'none'
+											textDecoration: 'none',
+											fontWeight: part.bold ? 'bold' : undefined
 										}}
 									>
 										{part.content}

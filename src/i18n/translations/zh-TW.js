@@ -166,53 +166,79 @@ const zhTW = {
 		{
 			startDate: "2025/10",
 			endDate: "至今",
-			title: "全端工程師 | 智聯服務股份有限公司",
+			title: "全端工程師｜智聯服務股份有限公司",
 			logo: "/images/experience/ast-logo.png",
 			description: [
 				{
-					text: "主導中西醫智慧巡診平台從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。"
+					parts: [
+						{ type: "text", content: "主導" },
+						{ type: "bold", content: "中西醫智慧巡診平台" },
+						{ type: "text", content: "從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。" }
+					]
 				},
 				{
-					text: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立跨系統自動化服務流程。"
+					parts: [
+						{ type: "text", content: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立" },
+						{ type: "bold", content: "跨系統自動化服務流程" },
+						{ type: "text", content: "。" }
+					]
 				},
 				{
-					text: "建置 Docker Compose、Nginx 與 GitHub Actions CI/CD 自動化部署流程，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。"
+					parts: [
+						{ type: "text", content: "建置 Docker Compose、Nginx 與 GitHub Actions " },
+						{ type: "bold", content: "CI/CD 自動化部署流程" },
+						{ type: "text", content: "，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。" }
+					]
 				},
 				{
 					parts: [
 						{ type: "text", content: "開發" },
-						{ type: "link", content: "新竹攻城獅", url: "/project/lioneers-ast" },
-						{ type: "text", content: "官方 App，整合會員、活動與門票服務，服務上千名活躍用戶。" }
+						{ type: "link", content: "新竹攻城獅官方 App", url: "/project/lioneers-ast", bold: true },
+						{ type: "text", content: "，整合會員、活動與門票服務，服務上千名活躍用戶。" }
 					]
 				},
 				{
-					text: "開發 LINE LIFF 課程報名系統，將傳統人工詢問與登記流程數位化與自動化。"
+					parts: [
+						{ type: "text", content: "開發 " },
+						{ type: "bold", content: "LINE LIFF 課程報名系統" },
+						{ type: "text", content: "，將傳統人工詢問與登記流程數位化與自動化。" }
+					]
 				}
 			]
 		},
 		{
 			startDate: "2025/03",
 			endDate: "2025/09",
-			title: "APP工程師 | 艾捷科技有限公司",
+			title: "App 工程師｜艾捷科技有限公司",
 			logo: "/images/experience/ajie-logo.png",
 			description: [
 				{
-					text: "基於開源專案 Chromium 原始碼進行客製化 Android 瀏覽器開發與功能調校。"
+					parts: [
+						{ type: "text", content: "基於開源專案 " },
+						{ type: "bold", content: "Chromium" },
+						{ type: "text", content: " 原始碼進行客製化 Android 瀏覽器開發與功能調校。" }
+					]
 				},
 				{
-					text: "使用 Java 撰寫 Android 單元測試，達成 50% 以上的測試覆蓋率，提升程式碼品質與系統穩定性。"
+					parts: [
+						{ type: "text", content: "使用 Java 撰寫 Android 單元測試，達成 " },
+						{ type: "bold", content: "50% 以上的測試覆蓋率" },
+						{ type: "text", content: "，提升程式碼品質與系統穩定性。" }
+					]
 				}
 			]
 		},
 		{
 			startDate: "2023/11",
 			endDate: "2025/02",
-			title: "APP工程師 | 發條橘子科技股份有限公司",
+			title: "App 工程師｜發條橘子科技股份有限公司",
 			logo: "/images/experience/cwo-logo.jpg",
 			description: [
 				{
 					parts: [
-						{ type: "text", content: "擔任 App 團隊主要開發者，交付超過 5 款應用，涵蓋手機、TV 與車用載具，並參與 " },
+						{ type: "text", content: "擔任 App 團隊主要開發者，交付" },
+						{ type: "bold", content: "超過 5 款應用" },
+						{ type: "text", content: "，涵蓋手機、TV 與車用載具，並參與 " },
 						{ type: "link", content: "EMS 能源管理系統", url: "/project/ems" },
 						{ type: "text", content: "架構設計與硬體整合。" }
 					]
@@ -221,25 +247,31 @@ const zhTW = {
 					parts: [
 						{ type: "text", content: "主導" },
 						{ type: "link", content: "廚事寶智慧廚電", url: "/project/link-home" },
-						{ type: "text", content: "等 IoT 裝置 App 開發，整合 BLE / BluFi 通訊協定並優化斷線重連機制，使硬體串接成功率提升至 90% 以上。" }
+						{ type: "text", content: "等 IoT 裝置 App 開發，整合 BLE / BluFi 通訊協定並優化斷線重連機制，使硬體串接成功率提升至 " },
+						{ type: "bold", content: "90% 以上" },
+						{ type: "text", content: "。" }
 					]
 				},
 				{
-					text: "進行跨平台技術選型與系統重構，在維持系統流暢度的前提下，降低團隊後續 50% 以上的開發與維護成本。"
+					parts: [
+						{ type: "text", content: "進行跨平台技術選型與系統重構，在維持系統流暢度的前提下，降低團隊後續 " },
+						{ type: "bold", content: "50% 以上的開發與維護成本" },
+						{ type: "text", content: "。" }
+					]
 				}
 			]
 		},
 		{
 			startDate: "2020/09",
 			endDate: "2023/07",
-			title: "實習工程師 | 國立台中科技大學",
+			title: "實習工程師｜國立臺中科技大學",
 			logo: "/images/experience/nutc-logo.jpg",
 			description: [
 				{
 					parts: [
-						{ type: "text", content: "參與產學合作，使用 Java、Kotlin 與 Flutter 開發食藥署\"" },
+						{ type: "text", content: "參與產學合作，使用 Java、Kotlin 與 Flutter 開發食藥署「" },
 						{ type: "link", content: "移動 FDA", url: "/project/fda" },
-						{ type: "text", content: "\"(離線稽查與電子簽名)及\"台達機械助手\"等智慧應用。" }
+						{ type: "text", content: "」（離線稽查與電子簽名）及「台達機械助手」等智慧應用。" }
 					]
 				},
 				{
@@ -969,124 +1001,6 @@ const zhTW = {
 			{ category: "AI", items: [{ name: "Python", bold: false }, { name: "Deep Learning", bold: false }, { name: "Computer Vision", bold: false }, { name: "ST-GCN", bold: false }] },
 			{ category: "IoT", items: [{ name: "BLE", bold: false }, { name: "BluFi", bold: false }] },
 			{ category: "Testing", items: [{ name: "Unit Testing", bold: false }, { name: "Appium", bold: false }] },
-		],
-		experience: [
-			{
-				startDate: "2025/10",
-				endDate: "至今",
-				title: "全端工程師｜智聯服務股份有限公司",
-				logo: "/images/experience/ast-logo.png",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "主導" },
-							{ type: "bold", content: "中西醫智慧巡診平台" },
-							{ type: "text", content: "從需求分析、系統架構設計至正式上線，負責 Go 後端、React 管理平台及 PostgreSQL 資料庫開發。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "整合第三方叫車 API、LINE 登入、診單排程、任務狀態同步及通知機制，建立" },
-							{ type: "bold", content: "跨系統自動化服務流程" },
-							{ type: "text", content: "。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "建置 Docker Compose、Nginx 與 GitHub Actions " },
-							{ type: "bold", content: "CI/CD 自動化部署流程" },
-							{ type: "text", content: "，負責 Azure / GCP 雲端環境建置、資料庫遷移及正式環境維運。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "開發" },
-							{ type: "link", content: "新竹攻城獅官方 App", url: "/project/lioneers-ast", bold: true },
-							{ type: "text", content: "，整合會員、活動與門票服務，服務上千名活躍用戶。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "開發 " },
-							{ type: "bold", content: "LINE LIFF 課程報名系統" },
-							{ type: "text", content: "，將傳統人工詢問與登記流程數位化與自動化。" }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2025/03",
-				endDate: "2025/09",
-				title: "App 工程師｜艾捷科技有限公司",
-				logo: "/images/experience/ajie-logo.png",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "基於開源專案 " },
-							{ type: "bold", content: "Chromium" },
-							{ type: "text", content: " 原始碼進行客製化 Android 瀏覽器開發與功能調校。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "使用 Java 撰寫 Android 單元測試，達成 " },
-							{ type: "bold", content: "50% 以上的測試覆蓋率" },
-							{ type: "text", content: "，提升程式碼品質與系統穩定性。" }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2023/11",
-				endDate: "2025/02",
-				title: "App 工程師｜發條橘子科技股份有限公司",
-				logo: "/images/experience/cwo-logo.jpg",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "擔任 App 團隊主要開發者，交付" },
-							{ type: "bold", content: "超過 5 款應用" },
-							{ type: "text", content: "，涵蓋手機、TV 與車用載具，並參與 " },
-							{ type: "link", content: "EMS 能源管理系統", url: "/project/ems" },
-							{ type: "text", content: "架構設計與硬體整合。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "主導" },
-							{ type: "link", content: "廚事寶智慧廚電", url: "/project/link-home" },
-							{ type: "text", content: "等 IoT 裝置 App 開發，整合 BLE / BluFi 通訊協定並優化斷線重連機制，使硬體串接成功率提升至 " },
-							{ type: "bold", content: "90% 以上" },
-							{ type: "text", content: "。" }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "進行跨平台技術選型與系統重構，在維持系統流暢度的前提下，降低團隊後續 " },
-							{ type: "bold", content: "50% 以上的開發與維護成本" },
-							{ type: "text", content: "。" }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2020/09",
-				endDate: "2023/07",
-				title: "實習工程師｜國立臺中科技大學",
-				logo: "/images/experience/nutc-logo.jpg",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "參與產學合作，使用 Java、Kotlin 與 Flutter 開發食藥署「" },
-							{ type: "link", content: "移動 FDA", url: "/project/fda" },
-							{ type: "text", content: "」（離線稽查與電子簽名）及「台達機械助手」等智慧應用。" }
-						]
-					},
-					{
-						text: "參與 Dr. Voice 嗓音衛教、口腔衛教系統及警政署合作專案，負責行動端開發、藍牙與 IoT 裝置整合，以及網路封包與 UI 行為側錄分析。"
-					}
-				]
-			}
 		],
 		education: [
 			{

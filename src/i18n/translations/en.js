@@ -169,62 +169,94 @@ const en = {
 	        logo: "/images/experience/ast-logo.png",
 	        description: [
 	            {
-	                text: "Led the Smart TCM-Western Medicine Ward Round Platform from requirements analysis and system architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database."
-	            },
-	            {
-	                text: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish automated cross-system workflows."
-	            },
-	            {
-	                text: "Built Docker Compose, Nginx, and GitHub Actions CI/CD pipelines, and managed Azure / GCP cloud infrastructure, database migrations, and production operations."
+	                parts: [
+	                    { type: "text", content: "Led the " },
+	                    { type: "bold", content: "Smart TCM-Western Medicine Ward Round Platform" },
+	                    { type: "text", content: " from requirements analysis and architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database." }
+	                ]
 	            },
 	            {
 	                parts: [
-	                    { type: "text", content: "Developed the official App for " },
-	                    { type: "link", content: "Hsinchu Lioneers", url: "/project/lioneers-ast" },
+	                    { type: "text", content: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish " },
+	                    { type: "bold", content: "automated cross-system workflows" },
+	                    { type: "text", content: "." }
+	                ]
+	            },
+	            {
+	                parts: [
+	                    { type: "text", content: "Built Docker Compose, Nginx, and GitHub Actions " },
+	                    { type: "bold", content: "CI/CD pipelines" },
+	                    { type: "text", content: ", and managed Azure / GCP cloud infrastructure, database migrations, and production operations." }
+	                ]
+	            },
+	            {
+	                parts: [
+	                    { type: "text", content: "Developed the " },
+	                    { type: "link", content: "Hsinchu Lioneers Official App", url: "/project/lioneers-ast", bold: true },
 	                    { type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users." }
 	                ]
 	            },
 	            {
-	                text: "Developed a LINE LIFF course registration system, digitizing and automating manual inquiry and enrollment workflows."
+	                parts: [
+	                    { type: "text", content: "Developed a " },
+	                    { type: "bold", content: "LINE LIFF course registration system" },
+	                    { type: "text", content: ", digitizing and automating manual inquiry and enrollment workflows." }
+	                ]
 	            }
 	        ]
 	    },
 	    {
 	        startDate: "2025/03",
 	        endDate: "2025/09",
-	        title: "APP Engineer | Ajie Technology",
+	        title: "App Engineer | Ajie Technology",
 	        logo: "/images/experience/ajie-logo.png",
 	        description: [
 	            {
-	                text: "Customized and maintained an Android browser based on the open-source Chromium codebase."
+	                parts: [
+	                    { type: "text", content: "Customized and tuned an Android browser based on the open-source " },
+	                    { type: "bold", content: "Chromium" },
+	                    { type: "text", content: " codebase." }
+	                ]
 	            },
 	            {
-	                text: "Wrote Android Unit Tests in Java, achieving over 50% test coverage to improve code quality and system stability."
+	                parts: [
+	                    { type: "text", content: "Implemented Android unit tests in Java, achieving " },
+	                    { type: "bold", content: "over 50% test coverage" },
+	                    { type: "text", content: " to improve code quality and system stability." }
+	                ]
 	            }
 	        ]
 	    },
 	    {
 	        startDate: "2023/11",
 	        endDate: "2025/02",
-	        title: "APP Engineer | Clockwork Orange Technology Co., Ltd.",
+	        title: "App Engineer | Clockwork Orange Technology Co., Ltd.",
 	        logo: "/images/experience/cwo-logo.jpg",
 	        description: [
 	            {
 	                parts: [
-	                    { type: "text", content: "Lead App developer delivering 5+ apps across mobile, TV, and in-vehicle devices, and contributed to " },
+	                    { type: "text", content: "Served as lead App developer delivering " },
+	                    { type: "bold", content: "5+ applications" },
+	                    { type: "text", content: " across mobile, TV, and in-vehicle devices, and contributed to " },
 	                    { type: "link", content: "EMS Energy Management System", url: "/project/ems" },
-	                    { type: "text", content: " architecture design and hardware integration." }
+	                    { type: "text", content: " architecture and hardware integration." }
 	                ]
 	            },
 	            {
 	                parts: [
-	                    { type: "text", content: "Led IoT smart appliance App development (" },
+	                    { type: "text", content: "Spearheaded IoT appliance App development (" },
 	                    { type: "link", content: "LinkHome Smart Kitchen", url: "/project/link-home" },
-	                    { type: "text", content: "), integrating BLE / BluFi protocols and optimizing reconnection logic to boost hardware pairing success rate above 90%." }
+	                    { type: "text", content: "), integrating BLE / BluFi protocols and optimizing reconnection logic to raise pairing success rate above " },
+	                    { type: "bold", content: "90%" },
+	                    { type: "text", content: "." }
 	                ]
 	            },
 	            {
-	                text: "Drove cross-platform technology selection and refactoring while preserving UI fluency, cutting ongoing development and maintenance costs by over 50%."
+	                parts: [
+	                    { type: "text", content: "Conducted cross-platform technology selection and system refactoring while maintaining UI fluency, reducing ongoing development and maintenance costs by " },
+	                    { type: "bold", content: "over 50%" },
+	                    { type: "text", content: "." }
+	                ]
 	            }
 	        ]
 	    },
@@ -236,13 +268,13 @@ const en = {
 	        description: [
 	            {
 	                parts: [
-	                    { type: "text", content: "Participated in industry-academia cooperation using Java, Kotlin, and Flutter to build FDA's \"" },
+	                    { type: "text", content: "Collaborated on industry-academia projects using Java, Kotlin, and Flutter to build FDA's " },
 	                    { type: "link", content: "Mobile FDA", url: "/project/fda" },
-	                    { type: "text", content: "\" (offline inspection & e-signature) and \"Delta Robot Assistant\"." }
+	                    { type: "text", content: " (offline inspection & e-signature) and \"Delta Robot Assistant\"." }
 	                ]
 	            },
 	            {
-	                text: "Contributed to \"Dr. Voice\", \"Dental Guard\", and a National Police Agency project, handling mobile development, Bluetooth / IoT integration, and network packet & UI behavior analysis."
+	                text: "Contributed to Dr. Voice, Dental Guard, and a National Police Agency project, handling mobile development, Bluetooth/IoT integration, and network packet/UI behavior analysis."
 	            }
 	        ]
 	    }
@@ -779,124 +811,6 @@ const en = {
 			{ category: "AI", items: [{ name: "Python", bold: false }, { name: "Deep Learning", bold: false }, { name: "Computer Vision", bold: false }, { name: "ST-GCN", bold: false }] },
 			{ category: "IoT", items: [{ name: "BLE", bold: false }, { name: "BluFi", bold: false }] },
 			{ category: "Testing", items: [{ name: "Unit Testing", bold: false }, { name: "Appium", bold: false }] },
-		],
-		experience: [
-			{
-				startDate: "2025/10",
-				endDate: "Present",
-				title: "Full-Stack Engineer | Acer Synergy Tech",
-				logo: "/images/experience/ast-logo.png",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "Led the " },
-							{ type: "bold", content: "Smart TCM-Western Medicine Ward Round Platform" },
-							{ type: "text", content: " from requirements analysis and architecture design to production launch, developing the Go backend, React admin portal, and PostgreSQL database." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Integrated third-party ride-hailing APIs, LINE Login, appointment scheduling, task status synchronization, and notifications to establish " },
-							{ type: "bold", content: "automated cross-system workflows" },
-							{ type: "text", content: "." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Built Docker Compose, Nginx, and GitHub Actions " },
-							{ type: "bold", content: "CI/CD pipelines" },
-							{ type: "text", content: ", and managed Azure / GCP cloud infrastructure, database migrations, and production operations." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Developed the " },
-							{ type: "link", content: "Hsinchu Lioneers Official App", url: "/project/lioneers-ast", bold: true },
-							{ type: "text", content: ", integrating membership, events, and ticketing to serve thousands of active users." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Developed a " },
-							{ type: "bold", content: "LINE LIFF course registration system" },
-							{ type: "text", content: ", digitizing and automating manual inquiry and enrollment workflows." }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2025/03",
-				endDate: "2025/09",
-				title: "App Engineer | Ajie Technology",
-				logo: "/images/experience/ajie-logo.png",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "Customized and tuned an Android browser based on the open-source " },
-							{ type: "bold", content: "Chromium" },
-							{ type: "text", content: " codebase." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Implemented Android unit tests in Java, achieving " },
-							{ type: "bold", content: "over 50% test coverage" },
-							{ type: "text", content: " to improve code quality and system stability." }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2023/11",
-				endDate: "2025/02",
-				title: "App Engineer | Clockwork Orange Technology Co., Ltd.",
-				logo: "/images/experience/cwo-logo.jpg",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "Served as lead App developer delivering " },
-							{ type: "bold", content: "5+ applications" },
-							{ type: "text", content: " across mobile, TV, and in-vehicle devices, and contributed to " },
-							{ type: "link", content: "EMS Energy Management System", url: "/project/ems" },
-							{ type: "text", content: " architecture and hardware integration." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Spearheaded IoT appliance App development (" },
-							{ type: "link", content: "LinkHome Smart Kitchen", url: "/project/link-home" },
-							{ type: "text", content: "), integrating BLE / BluFi protocols and optimizing reconnection logic to raise pairing success rate above " },
-							{ type: "bold", content: "90%" },
-							{ type: "text", content: "." }
-						]
-					},
-					{
-						parts: [
-							{ type: "text", content: "Conducted cross-platform technology selection and system refactoring while maintaining UI fluency, reducing ongoing development and maintenance costs by " },
-							{ type: "bold", content: "over 50%" },
-							{ type: "text", content: "." }
-						]
-					}
-				]
-			},
-			{
-				startDate: "2020/09",
-				endDate: "2023/07",
-				title: "Intern Engineer | National Taichung University of Science and Technology",
-				logo: "/images/experience/nutc-logo.jpg",
-				bullets: [
-					{
-						parts: [
-							{ type: "text", content: "Collaborated on industry-academia projects using Java, Kotlin, and Flutter to build FDA's " },
-							{ type: "link", content: "Mobile FDA", url: "/project/fda" },
-							{ type: "text", content: " (offline inspection & e-signature) and \"Delta Robot Assistant\"." }
-						]
-					},
-					{
-						text: "Contributed to Dr. Voice, Dental Guard, and a National Police Agency project, handling mobile development, Bluetooth/IoT integration, and network packet/UI behavior analysis."
-					}
-				]
-			}
 		],
 		education: [
 			{
