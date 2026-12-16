@@ -127,7 +127,7 @@
       "link": "",
       "technologies": [],
       "images": [],
-      "featured": false
+      "featured": true
     },
     {
       "id": "lioneers-ast",
@@ -157,7 +157,7 @@
       "link": "https://www.notion.so/18edf966129280aeb148d25d75ec9857?pvs=21",
       "technologies": [],
       "images": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "fda",
